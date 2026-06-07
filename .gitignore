@@ -1,0 +1,41 @@
+# Rust
+target/
+**/*.rs.bk
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/build/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+*.lock
+!pubspec.lock
+pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Release builds (too large for git)
+release/
+release.zip
+
+# Sensitive data - NEVER commit these
+**/.env
+**/.env.*
+**/secrets.*
+**/*api_key*
+**/*credential*
+**/shared_preferences.json
+
+# Cache
+**/gloss_cache.json

@@ -1,0 +1,30 @@
+
+name: memoling
+description: "记译 (MemoLing) - AI驱动的语言学习工具"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.2.0
+  provider: ^6.1.0
+  shared_preferences: ^2.2.0
+  window_manager: ^0.4.0
+  flutter_acrylic: ^1.1.4
+  fluent_ui: ^4.15.1
+  fluentui_system_icons: ^1.1.266
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
