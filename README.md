@@ -81,6 +81,22 @@ flutter run -d windows
 | `POST /gloss/remediate` | 带上下文的单词释义（补救查询） |
 | `POST /parse_syntax` | 语法分析 |
 
+## 致谢 / Acknowledgements
+
+本项目使用以下开源项目：
+
+- [Flutter](https://github.com/flutter/flutter) — BSD-3-Clause
+- [fluent_ui](https://github.com/bdlukaa/fluent_ui) — MIT
+- [flutter_acrylic](https://github.com/aloisdeniel/flutter_acrylic) — MIT
+- [window_manager](https://github.com/leanflutter/window_manager) — MIT
+- [provider](https://github.com/rrousselGit/provider) — MIT
+- [shared_preferences](https://github.com/flutter/packages) — BSD-3-Clause
+- [Rust](https://github.com/rust-lang/rust) — MIT / Apache-2.0
+- [Axum](https://github.com/tokio-rs/axum) — MIT
+- [Tokio](https://github.com/tokio-rs/tokio) — MIT
+- [reqwest](https://github.com/seanmonstar/reqwest) — MIT / Apache-2.0
+- [serde](https://github.com/serde-rs/serde) — MIT / Apache-2.0
+
 ## 许可证
 
-MIT License
+本项目基于 MIT 协议开源，详见 [LICENSE](./LICENSE)
