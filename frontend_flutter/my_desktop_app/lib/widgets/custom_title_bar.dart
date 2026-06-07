@@ -47,7 +47,7 @@ class CustomTitleBar extends StatelessWidget {
                 bottom: BorderSide(
                   color: isDark
                       ? Colors.white.withValues(alpha: 0.06)
-                      : Colors.black.withValues(alpha: 0.04),
+                      : Colors.black.withValues(alpha: 0.08),
                 ),
               ),
             ),

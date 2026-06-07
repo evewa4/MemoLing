@@ -742,7 +742,7 @@ async fn parse_syntax(
         w2.to_lowercase()
     }).collect();
 
-    for (i, word) in words.iter().enumerate() {
+    for (_i, word) in words.iter().enumerate() {
         let clean = word.replace(|c: char| !c.is_alphanumeric(), "");
         let lower = clean.to_lowercase();
 
@@ -781,7 +781,7 @@ async fn parse_syntax(
 
     // If no auxiliary found, look for action verbs by position
     if predicate_idx.is_none() {
-        for (i, word) in words.iter().enumerate() {
+        for (i, _word) in words.iter().enumerate() {
             if i == 0 { continue; }
             let lower = lower_words[i].clone();
             // Common verbs

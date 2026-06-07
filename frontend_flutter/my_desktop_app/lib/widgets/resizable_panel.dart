@@ -66,18 +66,16 @@ class _ResizableRowState extends State<ResizableRow> {
         onHorizontalDragEnd: (_) => setState(() => _isDragging = false),
         child: Container(
           width: _dividerWidth,
-          color: _isDragging
-              ? Theme.of(context).colorScheme.primary.withValues(alpha: 0.3)
-              : Theme.of(context).dividerColor,
+          color: Colors.transparent,
           child: Center(
             child: Container(
-              width: 2,
-              height: 32,
+              width: 3,
+              height: 40,
               decoration: BoxDecoration(
                 color: _isDragging
                     ? Theme.of(context).colorScheme.primary
-                    : Colors.grey,
-                borderRadius: BorderRadius.circular(1),
+                    : Theme.of(context).dividerColor,
+                borderRadius: BorderRadius.circular(1.5),
               ),
             ),
           ),
@@ -153,18 +151,16 @@ class _ResizableColumnState extends State<ResizableColumn> {
         onVerticalDragEnd: (_) => setState(() => _isDragging = false),
         child: Container(
           height: _dividerHeight,
-          color: _isDragging
-              ? Theme.of(context).colorScheme.primary.withValues(alpha: 0.3)
-              : Theme.of(context).dividerColor,
+          color: Colors.transparent,
           child: Center(
             child: Container(
-              height: 2,
-              width: 32,
+              height: 3,
+              width: 40,
               decoration: BoxDecoration(
                 color: _isDragging
                     ? Theme.of(context).colorScheme.primary
-                    : Colors.grey,
-                borderRadius: BorderRadius.circular(1),
+                    : Theme.of(context).dividerColor,
+                borderRadius: BorderRadius.circular(1.5),
               ),
             ),
           ),

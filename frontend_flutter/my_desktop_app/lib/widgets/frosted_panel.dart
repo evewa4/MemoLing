@@ -29,7 +29,7 @@ class FrostedPanel extends StatelessWidget {
     // Light tint for readability - native acrylic already blurs the desktop
     final bgColor = isDark
         ? Colors.black.withValues(alpha: opacity * 0.35)
-        : Colors.white.withValues(alpha: opacity * 0.5);
+        : Colors.white.withValues(alpha: opacity * 0.6);
     final radius = borderRadius ?? BorderRadius.circular(8);
 
     return Container(
@@ -46,7 +46,7 @@ class FrostedPanel extends StatelessWidget {
               border: border ?? Border.all(
                 color: isDark
                     ? Colors.white.withValues(alpha: 0.06)
-                    : Colors.black.withValues(alpha: 0.04),
+                    : Colors.black.withValues(alpha: 0.08),
               ),
             ),
             child: child,

@@ -30,6 +30,8 @@ class AppProvider extends ChangeNotifier {
   double _blurSigma = 15.0;
   double _frostOpacity = 0.7;
   bool _frostEnabled = true;
+  bool _backendAvailable = true;
+  String _errorMessage = '';
 
   // Gloss: separate notifier to avoid full rebuild
   final Map<String, Gloss> _glossCache = {};
@@ -70,6 +72,9 @@ class AppProvider extends ChangeNotifier {
   double get blurSigma => _blurSigma;
   double get frostOpacity => _frostOpacity;
   bool get frostEnabled => _frostEnabled;
+  bool get backendAvailable => _backendAvailable;
+  String get errorMessage => _errorMessage;
+  bool get hasError => _errorMessage.isNotEmpty;
 
   Gloss? get hoveredGloss => _hoveredGloss;
   Offset? get tooltipPosition => _tooltipPosition;
@@ -208,6 +213,10 @@ class AppProvider extends ChangeNotifier {
   void setFrostEnabled(bool value) { _frostEnabled = value; _savePreferences(); _updateWindowEffect(); notifyListeners(); }
   void toggleThemeMode() { _themeMode = _themeMode == ThemeMode.light ? ThemeMode.dark : ThemeMode.light; _savePreferences(); _updateWindowEffect(); notifyListeners(); }
 
+  void setBackendAvailable(bool v) { _backendAvailable = v; notifyListeners(); }
+
+  void clearError() { _errorMessage = ''; notifyListeners(); }
+
   Future<void> _updateWindowEffect() async {
     try {
       final isDark = _themeMode == ThemeMode.dark;
@@ -255,23 +264,28 @@ class AppProvider extends ChangeNotifier {
 
   Future<void> getReferenceTranslation() async {
     if (_sourceText.isEmpty) return;
+    _errorMessage = '';
     _isLoading = true;
     notifyListeners();
 
-    final config = _getProviderConfig();
-    final result = await _apiService.translate(
-      text: _sourceText,
-      sourceLang: 'auto',
-      targetLang: 'zh',
-      provider: _translationProvider,
-      providerBaseUrl: config['base_url'] ?? '',
-      apiKey: config['api_key'] ?? '',
-      model: config['model'] ?? '',
-      offline: false,
-    );
+    try {
+      final config = _getProviderConfig();
+      final result = await _apiService.translate(
+        text: _sourceText,
+        sourceLang: 'auto',
+        targetLang: 'zh',
+        provider: _translationProvider,
+        providerBaseUrl: config['base_url'] ?? '',
+        apiKey: config['api_key'] ?? '',
+        model: config['model'] ?? '',
+        offline: false,
+      );
 
-    _referenceTranslation = result['translated_text'] ?? '';
-    _lastMode = result['mode'] ?? 'ai';
+      _referenceTranslation = result['translated_text'] ?? '';
+      _lastMode = result['mode'] ?? 'ai';
+    } catch (e) {
+      _errorMessage = '翻译服务不可用，请检查后端连接或API配置';
+    }
 
     _isLoading = false;
     notifyListeners();
@@ -279,23 +293,28 @@ class AppProvider extends ChangeNotifier {
 
   Future<void> getScore() async {
     if (_referenceTranslation.isEmpty || _userTranslation.isEmpty) return;
+    _errorMessage = '';
     _isLoading = true;
     notifyListeners();
 
-    final config = _getProviderConfig();
-    final result = await _apiService.score(
-      reference: _referenceTranslation,
-      candidate: _userTranslation,
-      method: 'llm',
-      providerBaseUrl: config['base_url'] ?? '',
-      apiKey: config['api_key'] ?? '',
-      model: config['model'] ?? '',
-      offline: false,
-    );
+    try {
+      final config = _getProviderConfig();
+      final result = await _apiService.score(
+        reference: _referenceTranslation,
+        candidate: _userTranslation,
+        method: 'llm',
+        providerBaseUrl: config['base_url'] ?? '',
+        apiKey: config['api_key'] ?? '',
+        model: config['model'] ?? '',
+        offline: false,
+      );
 
-    _score = (result['score'] as num?)?.toDouble() ?? 0.0;
-    _scoreDetails = result['details'] ?? '';
-    _lastMode = result['mode'] ?? 'ai';
+      _score = (result['score'] as num?)?.toDouble() ?? 0.0;
+      _scoreDetails = result['details'] ?? '';
+      _lastMode = result['mode'] ?? 'ai';
+    } catch (e) {
+      _errorMessage = '评分服务不可用';
+    }
 
     _isLoading = false;
     notifyListeners();

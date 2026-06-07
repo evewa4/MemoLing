@@ -28,6 +28,10 @@ Desktop.ini
 # Release builds (too large for git)
 release/
 release.zip
+MemoLing-*.zip
+
+# Release notes (maintained on GitHub)
+RELEASE_NOTES.md
 
 # Sensitive data - NEVER commit these
 **/.env
