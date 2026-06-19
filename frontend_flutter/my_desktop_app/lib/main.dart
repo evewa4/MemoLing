@@ -1,93 +1,92 @@
+import 'dart:async';
 import 'dart:io';
 import 'package:flutter/material.dart' as material;
 import 'package:fluent_ui/fluent_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:window_manager/window_manager.dart';
-import 'package:flutter_acrylic/flutter_acrylic.dart' as acrylic;
 import 'package:path/path.dart' as p;
 import 'providers/app_provider.dart';
-import 'pages/home_page.dart';
+import 'pages/shell_page.dart';
+import 'services/api_service.dart';
 
 Process? _backendProcess;
 bool _backendStartedByUs = false;
 final ValueNotifier<bool> backendAvailable = ValueNotifier<bool>(false);
 
-Future<bool> _ensureBackendRunning() async {
-  // Check if backend is already running
+Future<void> _startBackend() async {
   try {
     final socket = await Socket.connect('localhost', 3000, timeout: const Duration(seconds: 1));
     socket.destroy();
     backendAvailable.value = true;
-    return true; // Backend already running
+    return;
   } catch (_) {}
 
-  // Find backend exe relative to current executable
   final exeDir = p.dirname(Platform.resolvedExecutable);
   final backendPath = p.join(exeDir, 'language_learning_backend.exe');
 
   if (!File(backendPath).existsSync()) {
     backendAvailable.value = false;
-    return false;
+    return;
   }
 
-  // Start backend with hidden console window
   _backendProcess = await Process.start(
     backendPath,
     [],
     workingDirectory: exeDir,
-    mode: ProcessStartMode.detached,
+    mode: ProcessStartMode.normal,
   );
   _backendStartedByUs = true;
 
-  // Wait for backend to be ready
   for (int i = 0; i < 30; i++) {
     await Future.delayed(const Duration(milliseconds: 200));
     try {
       final socket = await Socket.connect('localhost', 3000, timeout: const Duration(seconds: 1));
       socket.destroy();
       backendAvailable.value = true;
-      return true;
+      return;
     } catch (_) {}
   }
-
   backendAvailable.value = false;
-  return false;
+}
+
+Future<void> _shutdownBackend() async {
+  if (!_backendStartedByUs || _backendProcess == null) return;
+  try {
+    await ApiService().shutdown();
+  } catch (_) {}
+  await Future.delayed(const Duration(milliseconds: 300));
+  try {
+    _backendProcess?.kill();
+  } catch (_) {}
+  _backendProcess = null;
+  _backendStartedByUs = false;
 }
 
 void main() async {
   material.WidgetsFlutterBinding.ensureInitialized();
-
-  final backendReady = await _ensureBackendRunning();
-
   await windowManager.ensureInitialized();
 
-  WindowOptions windowOptions = const WindowOptions(
+  final windowOptions = const WindowOptions(
     size: Size(1280, 720),
     minimumSize: Size(800, 500),
     center: true,
-    backgroundColor: material.Colors.transparent,
     skipTaskbar: false,
     titleBarStyle: TitleBarStyle.hidden,
     title: '记译 MemoLing',
   );
 
   windowManager.waitUntilReadyToShow(windowOptions, () async {
-    await acrylic.Window.initialize();
-    await acrylic.Window.setEffect(
-      effect: acrylic.WindowEffect.acrylic,
-      color: const material.Color(0xDDFAFAFF),
-    );
     await windowManager.show();
     await windowManager.focus();
   });
 
-  runApp(MyApp(backendReady: backendReady));
+  runApp(MyApp());
+
+  unawaited(_startBackend());
 }
 
 class MyApp extends StatefulWidget {
-  final bool backendReady;
-
-  const MyApp({super.key, required this.backendReady});
+  const MyApp({super.key});
 
   @override
   State<MyApp> createState() => _MyAppState();
@@ -102,7 +101,7 @@ class _MyAppState extends State<MyApp> with WindowListener {
     windowManager.addListener(this);
     windowManager.setPreventClose(true);
     _appProvider = AppProvider();
-    _appProvider.setBackendAvailable(widget.backendReady);
+    _appProvider.setBackendAvailable(backendAvailable.value);
     backendAvailable.addListener(_onBackendAvailableChanged);
   }
 
@@ -120,15 +119,8 @@ class _MyAppState extends State<MyApp> with WindowListener {
 
   @override
   void onWindowClose() async {
-    if (_backendStartedByUs && _backendProcess != null) {
-      try {
-        _backendProcess!.kill();
-      } catch (_) {
-        // Process might have already exited
-      }
-      _backendProcess = null;
-      _backendStartedByUs = false;
-    }
+    await windowManager.hide();
+    await _shutdownBackend();
     await windowManager.destroy();
   }
 
@@ -145,18 +137,18 @@ class _MyAppState extends State<MyApp> with WindowListener {
               brightness: Brightness.light,
               accentColor: Colors.blue,
               visualDensity: VisualDensity.standard,
-              fontFamily: 'Segoe UI Variable',
+              fontFamily: 'Microsoft YaHei',
             ),
             darkTheme: FluentThemeData(
               brightness: Brightness.dark,
               accentColor: Colors.blue,
               visualDensity: VisualDensity.standard,
-              fontFamily: 'Segoe UI Variable',
+              fontFamily: 'Microsoft YaHei',
             ),
             themeMode: provider.themeMode == material.ThemeMode.dark
                 ? ThemeMode.dark
                 : ThemeMode.light,
-            home: const HomePage(),
+            home: const ShellPage(),
           );
         },
       ),

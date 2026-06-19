@@ -1,12 +1,10 @@
-import 'dart:ui';
 import 'package:fluent_ui/fluent_ui.dart';
 
-/// Frosted glass panel: native acrylic provides desktop blur,
-/// this widget adds semi-transparent tint for readability
+/// Simple panel container with solid background (no blur/acrylic).
 class FrostedPanel extends StatelessWidget {
   final Widget child;
-  final double blurSigma;
-  final double opacity;
+  final double blurSigma; // ignored, kept for API compat
+  final double opacity;   // ignored, kept for API compat
   final EdgeInsetsGeometry? padding;
   final EdgeInsetsGeometry? margin;
   final BorderRadius? borderRadius;
@@ -26,33 +24,23 @@ class FrostedPanel extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isDark = FluentTheme.of(context).brightness == Brightness.dark;
-    // Light tint for readability - native acrylic already blurs the desktop
     final bgColor = isDark
-        ? Colors.black.withValues(alpha: opacity * 0.35)
-        : Colors.white.withValues(alpha: opacity * 0.6);
+        ? const Color(0xFF2C2C2C)
+        : const Color(0xFFFAFAFA);
+    final borderColor = isDark
+        ? Colors.white.withValues(alpha: 0.06)
+        : Colors.black.withValues(alpha: 0.08);
     final radius = borderRadius ?? BorderRadius.circular(8);
 
     return Container(
       margin: margin,
-      child: ClipRRect(
+      padding: padding,
+      decoration: BoxDecoration(
+        color: bgColor,
         borderRadius: radius,
-        child: BackdropFilter(
-          filter: ImageFilter.blur(sigmaX: blurSigma, sigmaY: blurSigma),
-          child: Container(
-            padding: padding,
-            decoration: BoxDecoration(
-              color: bgColor,
-              borderRadius: radius,
-              border: border ?? Border.all(
-                color: isDark
-                    ? Colors.white.withValues(alpha: 0.06)
-                    : Colors.black.withValues(alpha: 0.08),
-              ),
-            ),
-            child: child,
-          ),
-        ),
+        border: border ?? Border.all(color: borderColor),
       ),
+      child: child,
     );
   }
 }

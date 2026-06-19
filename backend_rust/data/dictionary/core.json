@@ -1,0 +1,1165 @@
+{
+  "category": "core",
+  "entries": {
+    "a": {
+      "pos": "article",
+      "meaning": "一个",
+      "pattern": "a + n.",
+      "example": "I have a book.",
+      "level": "A1",
+      "related": ["an", "the"]
+    },
+    "an": {
+      "pos": "article",
+      "meaning": "一个（元音前）",
+      "pattern": "an + n.(vowel)",
+      "example": "She is an engineer.",
+      "level": "A1",
+      "related": ["a", "the"]
+    },
+    "the": {
+      "pos": "article",
+      "meaning": "这/那",
+      "pattern": "the + n.",
+      "example": "The book is on the table.",
+      "level": "A1",
+      "related": ["a", "an"]
+    },
+    "don't": {
+      "pos": "verb",
+      "meaning": "不（do的否定）",
+      "pattern": "don't + v. / don't + n.",
+      "example": "I don't know.",
+      "level": "A1",
+      "related": ["doesn't", "didn't"]
+    },
+    "dont": {
+      "pos": "verb",
+      "meaning": "不（do的否定）",
+      "pattern": "don't + v.",
+      "example": "I dont know.",
+      "level": "A1",
+      "related": ["don't"]
+    },
+    "doesn't": {
+      "pos": "verb",
+      "meaning": "不（does的否定）",
+      "pattern": "he/she/it doesn't + v.",
+      "example": "He doesn't like it.",
+      "level": "A1",
+      "related": ["don't", "didn't"]
+    },
+    "doesnt": {
+      "pos": "verb",
+      "meaning": "不（does的否定）",
+      "pattern": "doesn't + v.",
+      "example": "He doesnt like it.",
+      "level": "A1",
+      "related": ["doesn't"]
+    },
+    "didn't": {
+      "pos": "verb",
+      "meaning": "没（did的否定）",
+      "pattern": "didn't + v.",
+      "example": "I didn't go.",
+      "level": "A1",
+      "related": ["don't", "doesn't"]
+    },
+    "didnt": {
+      "pos": "verb",
+      "meaning": "没（did的否定）",
+      "pattern": "didn't + v.",
+      "example": "I didnt go.",
+      "level": "A1",
+      "related": ["didn't"]
+    },
+    "isn't": {
+      "pos": "verb",
+      "meaning": "不是（is的否定）",
+      "pattern": "he/she/it isn't + n./adj.",
+      "example": "He isn't here.",
+      "level": "A1",
+      "related": ["aren't", "wasn't"]
+    },
+    "isnt": {
+      "pos": "verb",
+      "meaning": "不是（is的否定）",
+      "pattern": "isn't + n./adj.",
+      "example": "He isnt here.",
+      "level": "A1",
+      "related": ["isn't"]
+    },
+    "aren't": {
+      "pos": "verb",
+      "meaning": "不是（are的否定）",
+      "pattern": "you/we/they aren't + n./adj.",
+      "example": "They aren't ready.",
+      "level": "A1",
+      "related": ["isn't", "weren't"]
+    },
+    "arent": {
+      "pos": "verb",
+      "meaning": "不是（are的否定）",
+      "pattern": "aren't + n./adj.",
+      "example": "They arent ready.",
+      "level": "A1",
+      "related": ["aren't"]
+    },
+    "wasn't": {
+      "pos": "verb",
+      "meaning": "不是（was的否定）",
+      "pattern": "he/she/it wasn't + n./adj.",
+      "example": "It wasn't easy.",
+      "level": "A1",
+      "related": ["isn't", "weren't"]
+    },
+    "wasnt": {
+      "pos": "verb",
+      "meaning": "不是（was的否定）",
+      "pattern": "wasn't + n./adj.",
+      "example": "It wasnt easy.",
+      "level": "A1",
+      "related": ["wasn't"]
+    },
+    "weren't": {
+      "pos": "verb",
+      "meaning": "不是（were的否定）",
+      "pattern": "you/we/they weren't + n./adj.",
+      "example": "We weren't ready.",
+      "level": "A1",
+      "related": ["aren't", "wasn't"]
+    },
+    "werent": {
+      "pos": "verb",
+      "meaning": "不是（were的否定）",
+      "pattern": "weren't + n./adj.",
+      "example": "We werent ready.",
+      "level": "A1",
+      "related": ["weren't"]
+    },
+    "haven't": {
+      "pos": "verb",
+      "meaning": "没有（have的否定）",
+      "pattern": "I/you/we/they haven't + p.p.",
+      "example": "I haven't seen it.",
+      "level": "A2",
+      "related": ["hasn't", "hadn't"]
+    },
+    "havent": {
+      "pos": "verb",
+      "meaning": "没有（have的否定）",
+      "pattern": "haven't + p.p.",
+      "example": "I havent seen it.",
+      "level": "A2",
+      "related": ["haven't"]
+    },
+    "hasn't": {
+      "pos": "verb",
+      "meaning": "没有（has的否定）",
+      "pattern": "he/she/it hasn't + p.p.",
+      "example": "She hasn't arrived.",
+      "level": "A2",
+      "related": ["haven't", "hadn't"]
+    },
+    "hasnt": {
+      "pos": "verb",
+      "meaning": "没有（has的否定）",
+      "pattern": "hasn't + p.p.",
+      "example": "She hasnt arrived.",
+      "level": "A2",
+      "related": ["hasn't"]
+    },
+    "hadn't": {
+      "pos": "verb",
+      "meaning": "没有（had的否定）",
+      "pattern": "hadn't + p.p.",
+      "example": "I hadn't eaten.",
+      "level": "A2",
+      "related": ["haven't", "hasn't"]
+    },
+    "hadnt": {
+      "pos": "verb",
+      "meaning": "没有（had的否定）",
+      "pattern": "hadn't + p.p.",
+      "example": "I hadnt eaten.",
+      "level": "A2",
+      "related": ["hadn't"]
+    },
+    "won't": {
+      "pos": "verb",
+      "meaning": "不会（will的否定）",
+      "pattern": "won't + v.",
+      "example": "I won't go.",
+      "level": "A1",
+      "related": ["wouldn't", "can't"]
+    },
+    "wont": {
+      "pos": "verb",
+      "meaning": "不会（will的否定）",
+      "pattern": "won't + v.",
+      "example": "I wont go.",
+      "level": "A1",
+      "related": ["won't"]
+    },
+    "wouldn't": {
+      "pos": "verb",
+      "meaning": "不会（would的否定）",
+      "pattern": "wouldn't + v.",
+      "example": "He wouldn't help.",
+      "level": "A2",
+      "related": ["won't", "couldn't"]
+    },
+    "wouldnt": {
+      "pos": "verb",
+      "meaning": "不会（would的否定）",
+      "pattern": "wouldn't + v.",
+      "example": "He wouldnt help.",
+      "level": "A2",
+      "related": ["wouldn't"]
+    },
+    "can't": {
+      "pos": "verb",
+      "meaning": "不能（can的否定）",
+      "pattern": "can't + v.",
+      "example": "I can't swim.",
+      "level": "A1",
+      "related": ["couldn't", "won't"]
+    },
+    "cant": {
+      "pos": "verb",
+      "meaning": "不能（can的否定）",
+      "pattern": "can't + v.",
+      "example": "I cant swim.",
+      "level": "A1",
+      "related": ["can't"]
+    },
+    "couldn't": {
+      "pos": "verb",
+      "meaning": "不能（could的否定）",
+      "pattern": "couldn't + v.",
+      "example": "I couldn't come.",
+      "level": "A2",
+      "related": ["can't", "wouldn't"]
+    },
+    "couldnt": {
+      "pos": "verb",
+      "meaning": "不能（could的否定）",
+      "pattern": "couldn't + v.",
+      "example": "I couldnt come.",
+      "level": "A2",
+      "related": ["couldn't"]
+    },
+    "shouldn't": {
+      "pos": "verb",
+      "meaning": "不应该",
+      "pattern": "shouldn't + v.",
+      "example": "You shouldn't smoke.",
+      "level": "A2",
+      "related": ["mustn't", "couldn't"]
+    },
+    "shouldnt": {
+      "pos": "verb",
+      "meaning": "不应该",
+      "pattern": "shouldn't + v.",
+      "example": "You shouldnt smoke.",
+      "level": "A2",
+      "related": ["shouldn't"]
+    },
+    "mustn't": {
+      "pos": "verb",
+      "meaning": "不应该/禁止",
+      "pattern": "mustn't + v.",
+      "example": "You mustn't tell.",
+      "level": "A2",
+      "related": ["shouldn't", "can't"]
+    },
+    "mustnt": {
+      "pos": "verb",
+      "meaning": "不应该/禁止",
+      "pattern": "mustn't + v.",
+      "example": "You mustnt tell.",
+      "level": "A2",
+      "related": ["mustn't"]
+    },
+    "it's": {
+      "pos": "pronoun",
+      "meaning": "它是（it is/it has）",
+      "pattern": "it's + n./adj./p.p.",
+      "example": "It's a book.",
+      "level": "A1",
+      "related": ["that's", "he's"]
+    },
+    "its": {
+      "pos": "pronoun",
+      "meaning": "它的",
+      "pattern": "its + n.",
+      "example": "The dog wagged its tail.",
+      "level": "A1",
+      "related": ["it's"]
+    },
+    "that's": {
+      "pos": "pronoun",
+      "meaning": "那是（that is）",
+      "pattern": "that's + n./adj.",
+      "example": "That's good.",
+      "level": "A1",
+      "related": ["it's", "this"]
+    },
+    "there's": {
+      "pos": "pronoun",
+      "meaning": "那里有（there is）",
+      "pattern": "there's + n.",
+      "example": "There's a cat.",
+      "level": "A1",
+      "related": ["that's", "here"]
+    },
+    "I'm": {
+      "pos": "pronoun",
+      "meaning": "我是（I am）",
+      "pattern": "I'm + n./adj.",
+      "example": "I'm a student.",
+      "level": "A1",
+      "related": ["you're", "he's"]
+    },
+    "you're": {
+      "pos": "pronoun",
+      "meaning": "你是（you are）",
+      "pattern": "you're + n./adj.",
+      "example": "You're kind.",
+      "level": "A1",
+      "related": ["I'm", "we're"]
+    },
+    "he's": {
+      "pos": "pronoun",
+      "meaning": "他是（he is/he has）",
+      "pattern": "he's + n./adj.",
+      "example": "He's tall.",
+      "level": "A1",
+      "related": ["she's", "it's"]
+    },
+    "she's": {
+      "pos": "pronoun",
+      "meaning": "她是（she is/she has）",
+      "pattern": "she's + n./adj.",
+      "example": "She's smart.",
+      "level": "A1",
+      "related": ["he's", "it's"]
+    },
+    "we're": {
+      "pos": "pronoun",
+      "meaning": "我们是（we are）",
+      "pattern": "we're + n./adj.",
+      "example": "We're ready.",
+      "level": "A1",
+      "related": ["they're", "you're"]
+    },
+    "they're": {
+      "pos": "pronoun",
+      "meaning": "他们是（they are）",
+      "pattern": "they're + n./adj.",
+      "example": "They're friends.",
+      "level": "A1",
+      "related": ["we're", "you're"]
+    },
+    "i": {
+      "pos": "pronoun",
+      "meaning": "我",
+      "pattern": "I + verb",
+      "example": "I like music.",
+      "level": "A1",
+      "related": ["me", "my"]
+    },
+    "you": {
+      "pos": "pronoun",
+      "meaning": "你/你们",
+      "pattern": "you + verb",
+      "example": "You are smart.",
+      "level": "A1",
+      "related": ["your"]
+    },
+    "he": {
+      "pos": "pronoun",
+      "meaning": "他",
+      "pattern": "he + verb(s)",
+      "example": "He runs fast.",
+      "level": "A1",
+      "related": ["him", "his"]
+    },
+    "she": {
+      "pos": "pronoun",
+      "meaning": "她",
+      "pattern": "she + verb(s)",
+      "example": "She sings well.",
+      "level": "A1",
+      "related": ["her"]
+    },
+    "it": {
+      "pos": "pronoun",
+      "meaning": "它",
+      "pattern": "it + verb(s)",
+      "example": "It is raining.",
+      "level": "A1",
+      "related": ["its"]
+    },
+    "we": {
+      "pos": "pronoun",
+      "meaning": "我们",
+      "pattern": "we + verb",
+      "example": "We are friends.",
+      "level": "A1",
+      "related": ["us", "our"]
+    },
+    "they": {
+      "pos": "pronoun",
+      "meaning": "他们",
+      "pattern": "they + verb",
+      "example": "They play soccer.",
+      "level": "A1",
+      "related": ["them", "their"]
+    },
+    "me": {
+      "pos": "pronoun",
+      "meaning": "我（宾格）",
+      "pattern": "verb + me",
+      "example": "Tell me the truth.",
+      "level": "A1",
+      "related": ["i", "my"]
+    },
+    "him": {
+      "pos": "pronoun",
+      "meaning": "他（宾格）",
+      "pattern": "verb + him",
+      "example": "I saw him yesterday.",
+      "level": "A1",
+      "related": ["he", "his"]
+    },
+    "her": {
+      "pos": "pronoun",
+      "meaning": "她（宾格/形容词性）",
+      "pattern": "verb + her / her + n.",
+      "example": "Give her the book.",
+      "level": "A1",
+      "related": ["she"]
+    },
+    "us": {
+      "pos": "pronoun",
+      "meaning": "我们（宾格）",
+      "pattern": "verb + us",
+      "example": "Join us for dinner.",
+      "level": "A1",
+      "related": ["we", "our"]
+    },
+    "them": {
+      "pos": "pronoun",
+      "meaning": "他们（宾格）",
+      "pattern": "verb + them",
+      "example": "I called them.",
+      "level": "A1",
+      "related": ["they", "their"]
+    },
+    "my": {
+      "pos": "pronoun",
+      "meaning": "我的",
+      "pattern": "my + n.",
+      "example": "My name is Tom.",
+      "level": "A1",
+      "related": ["i", "me"]
+    },
+    "your": {
+      "pos": "pronoun",
+      "meaning": "你的",
+      "pattern": "your + n.",
+      "example": "Your bag is heavy.",
+      "level": "A1",
+      "related": ["you"]
+    },
+    "his": {
+      "pos": "pronoun",
+      "meaning": "他的",
+      "pattern": "his + n.",
+      "example": "His car is red.",
+      "level": "A1",
+      "related": ["he", "him"]
+    },
+    "our": {
+      "pos": "pronoun",
+      "meaning": "我们的",
+      "pattern": "our + n.",
+      "example": "Our team won.",
+      "level": "A1",
+      "related": ["we", "us"]
+    },
+    "their": {
+      "pos": "pronoun",
+      "meaning": "他们的",
+      "pattern": "their + n.",
+      "example": "Their house is big.",
+      "level": "A1",
+      "related": ["they", "them"]
+    },
+    "this": {
+      "pos": "pronoun",
+      "meaning": "这个",
+      "pattern": "this + n.",
+      "example": "This is my pen.",
+      "level": "A1",
+      "related": ["that", "these"]
+    },
+    "that": {
+      "pos": "pronoun",
+      "meaning": "那个",
+      "pattern": "that + n.",
+      "example": "That is a good idea.",
+      "level": "A1",
+      "related": ["this", "those"]
+    },
+    "these": {
+      "pos": "pronoun",
+      "meaning": "这些",
+      "pattern": "these + n.(pl.)",
+      "example": "These are my books.",
+      "level": "A1",
+      "related": ["those", "this"]
+    },
+    "those": {
+      "pos": "pronoun",
+      "meaning": "那些",
+      "pattern": "those + n.(pl.)",
+      "example": "Those are beautiful.",
+      "level": "A1",
+      "related": ["these", "that"]
+    },
+    "what": {
+      "pos": "pronoun",
+      "meaning": "什么",
+      "pattern": "what + be/verb",
+      "example": "What is your name?",
+      "level": "A1",
+      "related": ["who", "which"]
+    },
+    "who": {
+      "pos": "pronoun",
+      "meaning": "谁",
+      "pattern": "who + verb",
+      "example": "Who is she?",
+      "level": "A1",
+      "related": ["what", "which"]
+    },
+    "which": {
+      "pos": "pronoun",
+      "meaning": "哪个",
+      "pattern": "which + n.",
+      "example": "Which one do you like?",
+      "level": "A1",
+      "related": ["what", "who"]
+    },
+    "in": {
+      "pos": "preposition",
+      "meaning": "在...里",
+      "pattern": "in + n. / in the morning",
+      "example": "I am in the room.",
+      "level": "A1",
+      "related": ["on", "at"]
+    },
+    "on": {
+      "pos": "preposition",
+      "meaning": "在...上",
+      "pattern": "on + n. / be on + n.",
+      "example": "The cup is on the desk.",
+      "level": "A1",
+      "related": ["in", "under"]
+    },
+    "at": {
+      "pos": "preposition",
+      "meaning": "在(时间/地点)",
+      "pattern": "at + time/place",
+      "example": "I get up at 7.",
+      "level": "A1",
+      "related": ["in", "on"]
+    },
+    "to": {
+      "pos": "preposition",
+      "meaning": "到/向",
+      "pattern": "go to + n. / to + verb",
+      "example": "I go to school.",
+      "level": "A1",
+      "related": ["from", "into"]
+    },
+    "for": {
+      "pos": "preposition",
+      "meaning": "为了/因为",
+      "pattern": "for + n. / for + time",
+      "example": "This is for you.",
+      "level": "A1",
+      "related": ["to", "with"]
+    },
+    "with": {
+      "pos": "preposition",
+      "meaning": "和/用",
+      "pattern": "with + n. / with the help of",
+      "example": "Come with me.",
+      "level": "A1",
+      "related": ["without", "by"]
+    },
+    "by": {
+      "pos": "preposition",
+      "meaning": "通过/被",
+      "pattern": "by + n. / by + doing",
+      "example": "I go by bus.",
+      "level": "A1",
+      "related": ["with", "from"]
+    },
+    "from": {
+      "pos": "preposition",
+      "meaning": "从",
+      "pattern": "from + n. / come from",
+      "example": "I come from China.",
+      "level": "A1",
+      "related": ["to", "by"]
+    },
+    "of": {
+      "pos": "preposition",
+      "meaning": "...的",
+      "pattern": "of + n. / a lot of",
+      "example": "A cup of tea.",
+      "level": "A1",
+      "related": ["for", "with"]
+    },
+    "about": {
+      "pos": "preposition",
+      "meaning": "关于",
+      "pattern": "about + n. / talk about",
+      "example": "Tell me about it.",
+      "level": "A1",
+      "related": ["of", "on"]
+    },
+    "into": {
+      "pos": "preposition",
+      "meaning": "进入",
+      "pattern": "go into / turn into",
+      "example": "Come into the room.",
+      "level": "A1",
+      "related": ["in", "to"]
+    },
+    "through": {
+      "pos": "preposition",
+      "meaning": "通过/穿过",
+      "pattern": "through + n. / go through",
+      "example": "Walk through the door.",
+      "level": "A2",
+      "related": ["across", "over"]
+    },
+    "over": {
+      "pos": "preposition",
+      "meaning": "在...上方/超过",
+      "pattern": "over + n. / all over",
+      "example": "The bird flew over.",
+      "level": "A1",
+      "related": ["under", "above"]
+    },
+    "under": {
+      "pos": "preposition",
+      "meaning": "在...下面",
+      "pattern": "under + n. / go under",
+      "example": "The cat is under the table.",
+      "level": "A1",
+      "related": ["over", "below"]
+    },
+    "between": {
+      "pos": "preposition",
+      "meaning": "在...之间",
+      "pattern": "between A and B",
+      "example": "Between you and me.",
+      "level": "A1",
+      "related": ["among", "among"]
+    },
+    "after": {
+      "pos": "preposition",
+      "meaning": "在...之后",
+      "pattern": "after + n. / after + doing",
+      "example": "After school, I go home.",
+      "level": "A1",
+      "related": ["before", "until"]
+    },
+    "before": {
+      "pos": "preposition",
+      "meaning": "在...之前",
+      "pattern": "before + n. / before + doing",
+      "example": "Before class, read the book.",
+      "level": "A1",
+      "related": ["after", "until"]
+    },
+    "during": {
+      "pos": "preposition",
+      "meaning": "在...期间",
+      "pattern": "during + n.",
+      "example": "During the meeting, be quiet.",
+      "level": "A2",
+      "related": ["while", "in"]
+    },
+    "without": {
+      "pos": "preposition",
+      "meaning": "没有",
+      "pattern": "without + n./doing",
+      "example": "I can't do it without you.",
+      "level": "A2",
+      "related": ["with", "by"]
+    },
+    "around": {
+      "pos": "preposition",
+      "meaning": "围绕/大约",
+      "pattern": "around + n. / around the world",
+      "example": "Look around you.",
+      "level": "A1",
+      "related": ["about", "over"]
+    },
+    "along": {
+      "pos": "preposition",
+      "meaning": "沿着",
+      "pattern": "along + n. / along the road",
+      "example": "Walk along the river.",
+      "level": "A2",
+      "related": ["across", "through"]
+    },
+    "behind": {
+      "pos": "preposition",
+      "meaning": "在...后面",
+      "pattern": "behind + n.",
+      "example": "The park is behind the school.",
+      "level": "A1",
+      "related": ["in front of", "after"]
+    },
+    "beside": {
+      "pos": "preposition",
+      "meaning": "在...旁边",
+      "pattern": "beside + n.",
+      "example": "Sit beside me.",
+      "level": "A2",
+      "related": ["next to", "by"]
+    },
+    "above": {
+      "pos": "preposition",
+      "meaning": "在...上方",
+      "pattern": "above + n.",
+      "example": "The picture is above the sofa.",
+      "level": "A1",
+      "related": ["over", "below"]
+    },
+    "below": {
+      "pos": "preposition",
+      "meaning": "在...下方",
+      "pattern": "below + n.",
+      "example": "The temperature is below zero.",
+      "level": "A1",
+      "related": ["under", "above"]
+    },
+    "among": {
+      "pos": "preposition",
+      "meaning": "在...之中",
+      "pattern": "among + n.(pl.)",
+      "example": "Among the students, she is the best.",
+      "level": "A2",
+      "related": ["between", "in"]
+    },
+    "across": {
+      "pos": "preposition",
+      "meaning": "穿过",
+      "pattern": "across + n. / go across",
+      "example": "Walk across the street.",
+      "level": "A2",
+      "related": ["through", "over"]
+    },
+    "toward": {
+      "pos": "preposition",
+      "meaning": "朝向",
+      "pattern": "toward + n.",
+      "example": "Walk toward the door.",
+      "level": "A2",
+      "related": ["to", "into"]
+    },
+    "against": {
+      "pos": "preposition",
+      "meaning": "反对/靠着",
+      "pattern": "against + n. / be against",
+      "example": "I am against the plan.",
+      "level": "A2",
+      "related": ["for", "with"]
+    },
+    "upon": {
+      "pos": "preposition",
+      "meaning": "在...之上",
+      "pattern": "upon + n. / once upon a time",
+      "example": "Once upon a time...",
+      "level": "A2",
+      "related": ["on", "above"]
+    },
+    "and": {
+      "pos": "conjunction",
+      "meaning": "和/与",
+      "pattern": "A and B / and then",
+      "example": "You and I are friends.",
+      "level": "A1",
+      "related": ["or", "but"]
+    },
+    "but": {
+      "pos": "conjunction",
+      "meaning": "但是",
+      "pattern": "..., but ...",
+      "example": "I am tired but happy.",
+      "level": "A1",
+      "related": ["and", "although"]
+    },
+    "or": {
+      "pos": "conjunction",
+      "meaning": "或者",
+      "pattern": "A or B / either...or",
+      "example": "Tea or coffee?",
+      "level": "A1",
+      "related": ["and", "either"]
+    },
+    "so": {
+      "pos": "conjunction",
+      "meaning": "所以/因此",
+      "pattern": "..., so ...",
+      "example": "It rained, so I stayed home.",
+      "level": "A1",
+      "related": ["because", "but"]
+    },
+    "because": {
+      "pos": "conjunction",
+      "meaning": "因为",
+      "pattern": "because + clause / because of + n.",
+      "example": "I stayed because it rained.",
+      "level": "A1",
+      "related": ["so", "since"]
+    },
+    "if": {
+      "pos": "conjunction",
+      "meaning": "如果",
+      "pattern": "if + clause",
+      "example": "If it rains, stay home.",
+      "level": "A1",
+      "related": ["unless", "when"]
+    },
+    "when": {
+      "pos": "conjunction",
+      "meaning": "当...时",
+      "pattern": "when + clause",
+      "example": "When I was young, I liked games.",
+      "level": "A1",
+      "related": ["while", "if"]
+    },
+    "while": {
+      "pos": "conjunction",
+      "meaning": "当...时/然而",
+      "pattern": "while + clause",
+      "example": "While I read, she cooked.",
+      "level": "A2",
+      "related": ["when", "although"]
+    },
+    "although": {
+      "pos": "conjunction",
+      "meaning": "虽然",
+      "pattern": "although + clause",
+      "example": "Although it rained, we went out.",
+      "level": "A2",
+      "related": ["but", "though"]
+    },
+    "since": {
+      "pos": "conjunction",
+      "meaning": "自从/因为",
+      "pattern": "since + clause / since + time",
+      "example": "I have lived here since 2010.",
+      "level": "A2",
+      "related": ["because", "until"]
+    },
+    "until": {
+      "pos": "conjunction",
+      "meaning": "直到",
+      "pattern": "until + clause / not...until",
+      "example": "Wait until I come back.",
+      "level": "A2",
+      "related": ["before", "since"]
+    },
+    "unless": {
+      "pos": "conjunction",
+      "meaning": "除非",
+      "pattern": "unless + clause",
+      "example": "I won't go unless you go.",
+      "level": "A2",
+      "related": ["if", "if"]
+    },
+    "whether": {
+      "pos": "conjunction",
+      "meaning": "是否",
+      "pattern": "whether...or not",
+      "example": "I wonder whether it's true.",
+      "level": "A2",
+      "related": ["if", "either"]
+    },
+    "though": {
+      "pos": "conjunction",
+      "meaning": "虽然",
+      "pattern": "though + clause / even though",
+      "example": "Though tired, he kept going.",
+      "level": "A2",
+      "related": ["although", "but"]
+    },
+    "than": {
+      "pos": "conjunction",
+      "meaning": "比",
+      "pattern": "adj.-er than / more than",
+      "example": "She is taller than me.",
+      "level": "A1",
+      "related": ["as"]
+    },
+    "as": {
+      "pos": "conjunction",
+      "meaning": "作为/当",
+      "pattern": "as + clause / as...as",
+      "example": "As I said before.",
+      "level": "A2",
+      "related": ["than", "like"]
+    },
+    "once": {
+      "pos": "conjunction",
+      "meaning": "一旦",
+      "pattern": "once + clause",
+      "example": "Once you learn, you never forget.",
+      "level": "A2",
+      "related": ["if", "when"]
+    },
+    "yes": {
+      "pos": "interjection",
+      "meaning": "是",
+      "pattern": "yes, + clause",
+      "example": "Yes, I agree.",
+      "level": "A1",
+      "related": ["no", "ok"]
+    },
+    "no": {
+      "pos": "interjection",
+      "meaning": "不/没有",
+      "pattern": "no + n. / no, + clause",
+      "example": "No, thank you.",
+      "level": "A1",
+      "related": ["yes", "not"]
+    },
+    "hello": {
+      "pos": "interjection",
+      "meaning": "你好",
+      "pattern": "say hello to + n.",
+      "example": "Hello, how are you?",
+      "level": "A1",
+      "related": ["hi", "hey"]
+    },
+    "please": {
+      "pos": "interjection",
+      "meaning": "请",
+      "pattern": "please + verb",
+      "example": "Please sit down.",
+      "level": "A1",
+      "related": ["sorry", "thanks"]
+    },
+    "sorry": {
+      "pos": "interjection",
+      "meaning": "对不起",
+      "pattern": "I'm sorry / sorry for + n.",
+      "example": "Sorry, I'm late.",
+      "level": "A1",
+      "related": ["please", "thanks"]
+    },
+    "thanks": {
+      "pos": "interjection",
+      "meaning": "谢谢",
+      "pattern": "thanks for + n./doing",
+      "example": "Thanks for your help.",
+      "level": "A1",
+      "related": ["sorry", "please"]
+    },
+    "welcome": {
+      "pos": "interjection",
+      "meaning": "欢迎",
+      "pattern": "you're welcome / welcome to + n.",
+      "example": "Welcome to China!",
+      "level": "A1",
+      "related": ["hello", "thanks"]
+    },
+    "ok": {
+      "pos": "interjection",
+      "meaning": "好的",
+      "pattern": "OK, + clause",
+      "example": "OK, let's go.",
+      "level": "A1",
+      "related": ["yes", "fine"]
+    },
+    "hey": {
+      "pos": "interjection",
+      "meaning": "嘿",
+      "pattern": "hey + clause",
+      "example": "Hey, wait for me!",
+      "level": "A1",
+      "related": ["hello", "hi"]
+    },
+    "hi": {
+      "pos": "interjection",
+      "meaning": "嗨",
+      "pattern": "hi + name",
+      "example": "Hi, Tom!",
+      "level": "A1",
+      "related": ["hello", "hey"]
+    },
+    "goodbye": {
+      "pos": "interjection",
+      "meaning": "再见",
+      "pattern": "say goodbye to + n.",
+      "example": "Goodbye, see you tomorrow.",
+      "level": "A1",
+      "related": ["hello", "bye"]
+    },
+    "wow": {
+      "pos": "interjection",
+      "meaning": "哇",
+      "pattern": "wow! + clause",
+      "example": "Wow, that's amazing!",
+      "level": "A1",
+      "related": ["oh"]
+    },
+    "oh": {
+      "pos": "interjection",
+      "meaning": "哦",
+      "pattern": "oh + clause",
+      "example": "Oh, I see.",
+      "level": "A1",
+      "related": ["wow"]
+    },
+    "some": {
+      "pos": "determiner",
+      "meaning": "一些",
+      "pattern": "some + n. / some of",
+      "example": "I need some water.",
+      "level": "A1",
+      "related": ["any", "many"]
+    },
+    "any": {
+      "pos": "determiner",
+      "meaning": "任何",
+      "pattern": "any + n. / any of",
+      "example": "Do you have any questions?",
+      "level": "A1",
+      "related": ["some", "every"]
+    },
+    "all": {
+      "pos": "determiner",
+      "meaning": "所有",
+      "pattern": "all + n. / all of",
+      "example": "All students are here.",
+      "level": "A1",
+      "related": ["some", "every"]
+    },
+    "many": {
+      "pos": "determiner",
+      "meaning": "许多",
+      "pattern": "many + n.(pl.) / how many",
+      "example": "I have many books.",
+      "level": "A1",
+      "related": ["much", "some"]
+    },
+    "much": {
+      "pos": "determiner",
+      "meaning": "很多(不可数)",
+      "pattern": "much + n.(uncount.) / how much",
+      "example": "I don't have much time.",
+      "level": "A1",
+      "related": ["many", "some"]
+    },
+    "every": {
+      "pos": "determiner",
+      "meaning": "每个",
+      "pattern": "every + n.(sing.)",
+      "example": "Every student passed.",
+      "level": "A1",
+      "related": ["each", "all"]
+    },
+    "each": {
+      "pos": "determiner",
+      "meaning": "每个(强调个体)",
+      "pattern": "each + n.(sing.) / each of",
+      "example": "Each person gets one.",
+      "level": "A2",
+      "related": ["every", "all"]
+    },
+    "most": {
+      "pos": "determiner",
+      "meaning": "大多数",
+      "pattern": "most + n. / most of",
+      "example": "Most people agree.",
+      "level": "A2",
+      "related": ["many", "some"]
+    },
+    "more": {
+      "pos": "determiner",
+      "meaning": "更多",
+      "pattern": "more + n. / more than",
+      "example": "I need more time.",
+      "level": "A1",
+      "related": ["most", "less"]
+    },
+    "such": {
+      "pos": "determiner",
+      "meaning": "如此的",
+      "pattern": "such + n. / such as",
+      "example": "Such a nice day!",
+      "level": "A2",
+      "related": ["so"]
+    },
+    "another": {
+      "pos": "determiner",
+      "meaning": "另一个",
+      "pattern": "another + n.(sing.)",
+      "example": "Have another cup.",
+      "level": "A1",
+      "related": ["other", "each"]
+    },
+    "both": {
+      "pos": "determiner",
+      "meaning": "两者都",
+      "pattern": "both A and B / both of",
+      "example": "Both options are good.",
+      "level": "A2",
+      "related": ["either", "neither"]
+    },
+    "neither": {
+      "pos": "determiner",
+      "meaning": "两者都不",
+      "pattern": "neither A nor B",
+      "example": "Neither is correct.",
+      "level": "A2",
+      "related": ["either", "both"]
+    },
+    "either": {
+      "pos": "determiner",
+      "meaning": "任一",
+      "pattern": "either A or B / either of",
+      "example": "Either day is fine.",
+      "level": "A2",
+      "related": ["neither", "both"]
+    },
+    "several": {
+      "pos": "determiner",
+      "meaning": "几个",
+      "pattern": "several + n.(pl.)",
+      "example": "Several students came.",
+      "level": "A2",
+      "related": ["some", "many"]
+    },
+    "other": {
+      "pos": "determiner",
+      "meaning": "其他的",
+      "pattern": "the other / other + n.(pl.)",
+      "example": "Other people may disagree.",
+      "level": "A1",
+      "related": ["another", "some"]
+    }
+  }
+}

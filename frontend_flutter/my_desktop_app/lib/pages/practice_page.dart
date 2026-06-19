@@ -1,0 +1,156 @@
+import 'package:fluent_ui/fluent_ui.dart';
+import 'package:provider/provider.dart';
+import '../providers/app_provider.dart';
+import '../widgets/resizable_panel.dart';
+import '../widgets/frosted_panel.dart';
+import '../widgets/source_panel.dart';
+import '../widgets/translation_panel.dart';
+import '../widgets/bottom_panel.dart';
+
+class PracticePage extends StatefulWidget {
+  const PracticePage({super.key});
+
+  @override
+  State<PracticePage> createState() => _PracticePageState();
+}
+
+class _PracticePageState extends State<PracticePage> {
+  final TextEditingController _sourceController = TextEditingController();
+  final TextEditingController _userTranslationController = TextEditingController();
+
+  @override
+  void initState() {
+    super.initState();
+    _sourceController.text = 'The cat sits on the mat.';
+  }
+
+  @override
+  void dispose() {
+    _sourceController.dispose();
+    _userTranslationController.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Consumer<AppProvider>(
+      builder: (context, provider, child) {
+        return Container(
+          color: Colors.transparent,
+          child: Column(
+            children: [
+              _buildModeSelector(provider),
+              Expanded(
+                child: ResizableColumn(
+                  initialTopRatio: 0.7,
+                  topChild: ResizableRow(
+                    initialLeftRatio: 0.5,
+                    leftChild: SourcePanel(
+                      sourceController: _sourceController,
+                      provider: provider,
+                    ),
+                    rightChild: TranslationPanel(
+                      userTranslationController: _userTranslationController,
+                      provider: provider,
+                    ),
+                  ),
+                  bottomChild: BottomPanel(
+                    provider: provider,
+                    onGetTranslation: () async {
+                      provider.setSourceText(_sourceController.text);
+                      await provider.getReferenceTranslation();
+                      await provider.parseSyntax();
+                    },
+                    onGetScore: () async {
+                      provider.setUserTranslation(_userTranslationController.text);
+                      await provider.getScore();
+                    },
+                  ),
+                ),
+              ),
+            ],
+          ),
+        );
+      },
+    );
+  }
+
+  Widget _buildModeSelector(AppProvider provider) {
+    return FrostedPanel(
+      margin: const EdgeInsets.fromLTRB(8, 4, 8, 0),
+      padding: const EdgeInsets.all(12),
+      borderRadius: BorderRadius.circular(12),
+      child: Row(
+        children: [
+          Expanded(
+            child: RadioGroup<DifficultyMode>(
+              groupValue: provider.mode,
+              onChanged: (v) { if (v != null) provider.setMode(v); },
+              child: Row(
+                children: DifficultyMode.values.map((mode) {
+                  return Padding(
+                    padding: const EdgeInsets.only(right: 12),
+                    child: RadioButton<DifficultyMode>(
+                      value: mode,
+                      content: Text(_modeLabel(mode)),
+                    ),
+                  );
+                }).toList(),
+              ),
+            ),
+          ),
+          const SizedBox(width: 16),
+          if (provider.mode == DifficultyMode.custom)
+            Row(
+              children: [
+                Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    const Text('单词提示'),
+                    const SizedBox(width: 6),
+                    ToggleSwitch(
+                      checked: provider.showWordHint,
+                      onChanged: provider.toggleWordHint,
+                    ),
+                  ],
+                ),
+                const SizedBox(width: 16),
+                Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    const Text('语法提示'),
+                    const SizedBox(width: 6),
+                    ToggleSwitch(
+                      checked: provider.showSyntaxHint,
+                      onChanged: provider.toggleSyntaxHint,
+                    ),
+                  ],
+                ),
+                const SizedBox(width: 16),
+                Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    const Text('评分详情'),
+                    const SizedBox(width: 6),
+                    ToggleSwitch(
+                      checked: provider.showScoreDetails,
+                      onChanged: provider.toggleScoreDetails,
+                    ),
+                  ],
+                ),
+              ],
+            ),
+        ],
+      ),
+    );
+  }
+
+  String _modeLabel(DifficultyMode mode) {
+    switch (mode) {
+      case DifficultyMode.easy: return '简单';
+      case DifficultyMode.normal: return '普通';
+      case DifficultyMode.hard: return '困难';
+      case DifficultyMode.custom: return '自定义';
+    }
+  }
+}

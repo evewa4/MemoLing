@@ -1,99 +1,84 @@
-import 'dart:ui';
 import 'package:fluent_ui/fluent_ui.dart';
 import 'package:window_manager/window_manager.dart';
 
 class CustomTitleBar extends StatelessWidget {
   final Widget? trailing;
-  final double blurSigma;
-  final double frostOpacity;
 
   const CustomTitleBar({
     super.key,
     this.trailing,
-    this.blurSigma = 15,
-    this.frostOpacity = 0.7,
   });
 
   @override
   Widget build(BuildContext context) {
     final isDark = FluentTheme.of(context).brightness == Brightness.dark;
     final bgColor = isDark
-        ? Colors.black.withValues(alpha: frostOpacity * 0.25)
-        : Colors.white.withValues(alpha: frostOpacity * 0.5);
+        ? const Color(0xFF2C2C2C)
+        : const Color(0xFFFAFAFA);
 
-    return GestureDetector(
-      onDoubleTap: () async {
-        if (await windowManager.isMaximized()) {
-          await windowManager.unmaximize();
-        } else {
-          await windowManager.maximize();
-        }
-      },
-      onPanStart: (_) async {
-        if (await windowManager.isMaximized()) {
-          await windowManager.unmaximize();
-        }
-        await windowManager.startDragging();
-      },
-      child: ClipRect(
-        child: BackdropFilter(
-          filter: ImageFilter.blur(sigmaX: blurSigma, sigmaY: blurSigma),
-          child: Container(
-            height: 40,
-            padding: const EdgeInsets.only(left: 16),
-            decoration: BoxDecoration(
-              color: bgColor,
-              border: Border(
-                bottom: BorderSide(
-                  color: isDark
-                      ? Colors.white.withValues(alpha: 0.06)
-                      : Colors.black.withValues(alpha: 0.08),
+    return Container(
+      height: 40,
+      decoration: BoxDecoration(
+        color: bgColor,
+        border: Border(
+          bottom: BorderSide(
+            color: isDark
+                ? Colors.white.withValues(alpha: 0.06)
+                : Colors.black.withValues(alpha: 0.08),
+          ),
+        ),
+      ),
+      child: Row(
+        children: [
+          // Drag area covers the title + icon
+          Expanded(
+            child: DragToMoveArea(
+              child: Padding(
+                padding: const EdgeInsets.only(left: 16),
+                child: Row(
+                  children: [
+                    Icon(
+                      FluentIcons.translate,
+                      size: 14,
+                      color: FluentTheme.of(context).accentColor,
+                    ),
+                    const SizedBox(width: 8),
+                    Text(
+                      '记译 MemoLing',
+                      style: FluentTheme.of(context).typography.caption?.copyWith(
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
+                  ],
                 ),
               ),
             ),
-            child: Row(
-              children: [
-                Icon(
-                  FluentIcons.translate,
-                  size: 14,
-                  color: FluentTheme.of(context).accentColor,
-                ),
-                const SizedBox(width: 8),
-                Text(
-                  '记译 MemoLing',
-                  style: FluentTheme.of(context).typography.caption?.copyWith(
-                    fontWeight: FontWeight.w600,
-                  ),
-                ),
-                const Spacer(),
-                if (trailing != null) trailing!,
-                _WindowButton(
-                  icon: FluentIcons.remove,
-                  tooltip: '最小化',
-                  onPressed: () => windowManager.minimize(),
-                ),
-                _WindowButton(
-                  icon: FluentIcons.checkbox_composite,
-                  iconSize: 12,
-                  tooltip: '最大化',
-                  onPressed: () async {
-                    if (await windowManager.isMaximized()) {
-                      await windowManager.unmaximize();
-                    } else {
-                      await windowManager.maximize();
-                    }
-                  },
-                ),
-                _WindowButton(
-                  icon: FluentIcons.chrome_close,
-                  tooltip: '关闭',
-                  onPressed: () => windowManager.close(),
-                  isClose: true,
-                ),
-              ],
-            ),
           ),
-        ),
+          if (trailing != null) trailing!,
+          _WindowButton(
+            icon: FluentIcons.remove,
+            tooltip: '最小化',
+            onPressed: () => windowManager.minimize(),
+          ),
+          _WindowButton(
+            icon: FluentIcons.checkbox_composite,
+            iconSize: 12,
+            tooltip: '最大化',
+            onPressed: () async {
+              if (await windowManager.isMaximized()) {
+                await windowManager.unmaximize();
+              } else {
+                await windowManager.maximize();
+              }
+            },
+          ),
+          _WindowButton(
+            icon: FluentIcons.chrome_close,
+            tooltip: '关闭',
+            onPressed: () => windowManager.close(),
+            isClose: true,
+          ),
+        ],
       ),
     );
   }

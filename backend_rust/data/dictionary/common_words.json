@@ -1,0 +1,2765 @@
+{
+  "category": "common_words",
+  "entries": {
+    "be": {
+      "pos": "verb",
+      "meaning": "是/存在",
+      "pattern": "be + n./adj.",
+      "example": "I am a student.",
+      "level": "A1",
+      "related": ["is", "am", "are"]
+    },
+    "am": {
+      "pos": "verb",
+      "meaning": "是（I）",
+      "pattern": "I am + n./adj.",
+      "example": "I am happy.",
+      "level": "A1",
+      "related": ["be", "is", "are"]
+    },
+    "is": {
+      "pos": "verb",
+      "meaning": "是（he/she/it）",
+      "pattern": "he/she/it is + n./adj.",
+      "example": "She is kind.",
+      "level": "A1",
+      "related": ["be", "am", "are"]
+    },
+    "are": {
+      "pos": "verb",
+      "meaning": "是（you/we/they）",
+      "pattern": "you/we/they are + n./adj.",
+      "example": "We are ready.",
+      "level": "A1",
+      "related": ["be", "is", "am"]
+    },
+    "was": {
+      "pos": "verb",
+      "meaning": "是（过去）",
+      "pattern": "he/she/it was + n./adj.",
+      "example": "He was tired.",
+      "level": "A1",
+      "related": ["is", "were"]
+    },
+    "were": {
+      "pos": "verb",
+      "meaning": "是（过去复数）",
+      "pattern": "you/we/they were + n./adj.",
+      "example": "They were late.",
+      "level": "A1",
+      "related": ["was", "are"]
+    },
+    "have": {
+      "pos": "verb",
+      "meaning": "有",
+      "pattern": "have + n. / have done",
+      "example": "I have a dog.",
+      "level": "A1",
+      "related": ["has", "had"]
+    },
+    "has": {
+      "pos": "verb",
+      "meaning": "有（三单）",
+      "pattern": "he/she/it has + n.",
+      "example": "She has two cats.",
+      "level": "A1",
+      "related": ["have", "had"]
+    },
+    "had": {
+      "pos": "verb",
+      "meaning": "有（过去）",
+      "pattern": "had + n. / had done",
+      "example": "I had a headache.",
+      "level": "A1",
+      "related": ["have", "has"]
+    },
+    "do": {
+      "pos": "verb",
+      "meaning": "做",
+      "pattern": "do + n. / do not + verb",
+      "example": "I do my homework.",
+      "level": "A1",
+      "related": ["does", "did"]
+    },
+    "does": {
+      "pos": "verb",
+      "meaning": "做（三单）",
+      "pattern": "does + n. / does not + verb",
+      "example": "She does her best.",
+      "level": "A1",
+      "related": ["do", "did"]
+    },
+    "did": {
+      "pos": "verb",
+      "meaning": "做（过去）",
+      "pattern": "did + n. / did not + verb",
+      "example": "He did a good job.",
+      "level": "A1",
+      "related": ["do", "does"]
+    },
+    "will": {
+      "pos": "verb",
+      "meaning": "将/会",
+      "pattern": "will + verb",
+      "example": "I will go tomorrow.",
+      "level": "A1",
+      "related": ["would", "shall"]
+    },
+    "would": {
+      "pos": "verb",
+      "meaning": "会/愿",
+      "pattern": "would + verb",
+      "example": "I would like tea.",
+      "level": "A1",
+      "related": ["will", "could"]
+    },
+    "can": {
+      "pos": "verb",
+      "meaning": "能/可以",
+      "pattern": "can + verb",
+      "example": "I can swim.",
+      "level": "A1",
+      "related": ["could", "may"]
+    },
+    "could": {
+      "pos": "verb",
+      "meaning": "能（过去/委婉）",
+      "pattern": "could + verb",
+      "example": "Could you help me?",
+      "level": "A1",
+      "related": ["can", "would"]
+    },
+    "should": {
+      "pos": "verb",
+      "meaning": "应该",
+      "pattern": "should + verb",
+      "example": "You should rest.",
+      "level": "A1",
+      "related": ["must", "ought to"]
+    },
+    "may": {
+      "pos": "verb",
+      "meaning": "可以/可能",
+      "pattern": "may + verb",
+      "example": "May I come in?",
+      "level": "A1",
+      "related": ["can", "might"]
+    },
+    "might": {
+      "pos": "verb",
+      "meaning": "可能",
+      "pattern": "might + verb",
+      "example": "It might rain.",
+      "level": "A2",
+      "related": ["may", "could"]
+    },
+    "must": {
+      "pos": "verb",
+      "meaning": "必须",
+      "pattern": "must + verb",
+      "example": "You must study hard.",
+      "level": "A1",
+      "related": ["should", "have to"]
+    },
+    "go": {
+      "pos": "verb",
+      "meaning": "去",
+      "pattern": "go to + n. / go + adv.",
+      "example": "I go to school.",
+      "level": "A1",
+      "related": ["goes", "went", "come"]
+    },
+    "goes": {
+      "pos": "verb",
+      "meaning": "去（三单）",
+      "pattern": "he/she/it goes to + n.",
+      "example": "She goes home early.",
+      "level": "A1",
+      "related": ["go", "went"]
+    },
+    "went": {
+      "pos": "verb",
+      "meaning": "去（过去）",
+      "pattern": "went to + n.",
+      "example": "We went to the park.",
+      "level": "A1",
+      "related": ["go", "goes"]
+    },
+    "come": {
+      "pos": "verb",
+      "meaning": "来",
+      "pattern": "come to + n. / come from",
+      "example": "Come here, please.",
+      "level": "A1",
+      "related": ["go", "comes"]
+    },
+    "comes": {
+      "pos": "verb",
+      "meaning": "来（三单）",
+      "pattern": "he/she/it comes + prep.",
+      "example": "He comes from China.",
+      "level": "A1",
+      "related": ["come"]
+    },
+    "get": {
+      "pos": "verb",
+      "meaning": "得到/变得",
+      "pattern": "get + n. / get + adj.",
+      "example": "I get up early.",
+      "level": "A1",
+      "related": ["gets", "become"]
+    },
+    "gets": {
+      "pos": "verb",
+      "meaning": "得到（三单）",
+      "pattern": "he/she/it gets + n./adj.",
+      "example": "She gets angry easily.",
+      "level": "A1",
+      "related": ["get"]
+    },
+    "make": {
+      "pos": "verb",
+      "meaning": "制作/使",
+      "pattern": "make + n. / make sb. + adj.",
+      "example": "I make a cake.",
+      "level": "A1",
+      "related": ["makes", "create"]
+    },
+    "makes": {
+      "pos": "verb",
+      "meaning": "制作（三单）",
+      "pattern": "he/she/it makes + n.",
+      "example": "He makes mistakes.",
+      "level": "A1",
+      "related": ["make"]
+    },
+    "take": {
+      "pos": "verb",
+      "meaning": "拿/带",
+      "pattern": "take + n. / take to + n.",
+      "example": "Take your time.",
+      "level": "A1",
+      "related": ["takes", "bring"]
+    },
+    "takes": {
+      "pos": "verb",
+      "meaning": "拿（三单）",
+      "pattern": "he/she/it takes + n.",
+      "example": "She takes a bus.",
+      "level": "A1",
+      "related": ["take"]
+    },
+    "give": {
+      "pos": "verb",
+      "meaning": "给",
+      "pattern": "give sb. sth. / give + n.",
+      "example": "Give me a hand.",
+      "level": "A1",
+      "related": ["gives", "take"]
+    },
+    "gives": {
+      "pos": "verb",
+      "meaning": "给（三单）",
+      "pattern": "he/she/it gives + n.",
+      "example": "He gives advice.",
+      "level": "A1",
+      "related": ["give"]
+    },
+    "say": {
+      "pos": "verb",
+      "meaning": "说",
+      "pattern": "say + sth. / say that",
+      "example": "Say hello to him.",
+      "level": "A1",
+      "related": ["says", "tell", "speak"]
+    },
+    "says": {
+      "pos": "verb",
+      "meaning": "说（三单）",
+      "pattern": "he/she/it says + sth.",
+      "example": "She says yes.",
+      "level": "A1",
+      "related": ["say"]
+    },
+    "tell": {
+      "pos": "verb",
+      "meaning": "告诉",
+      "pattern": "tell sb. sth. / tell about",
+      "example": "Tell me a story.",
+      "level": "A1",
+      "related": ["say", "speak"]
+    },
+    "know": {
+      "pos": "verb",
+      "meaning": "知道",
+      "pattern": "know + n. / know that",
+      "example": "I know the answer.",
+      "level": "A1",
+      "related": ["knows", "understand"]
+    },
+    "knows": {
+      "pos": "verb",
+      "meaning": "知道（三单）",
+      "pattern": "he/she/it knows + n.",
+      "example": "He knows the truth.",
+      "level": "A1",
+      "related": ["know"]
+    },
+    "think": {
+      "pos": "verb",
+      "meaning": "想/认为",
+      "pattern": "think + that / think about",
+      "example": "I think so.",
+      "level": "A1",
+      "related": ["thinks", "believe"]
+    },
+    "thinks": {
+      "pos": "verb",
+      "meaning": "想（三单）",
+      "pattern": "he/she/it thinks + that",
+      "example": "She thinks it's fine.",
+      "level": "A1",
+      "related": ["think"]
+    },
+    "see": {
+      "pos": "verb",
+      "meaning": "看见",
+      "pattern": "see + n. / see that",
+      "example": "I see a bird.",
+      "level": "A1",
+      "related": ["sees", "look", "watch"]
+    },
+    "sees": {
+      "pos": "verb",
+      "meaning": "看见（三单）",
+      "pattern": "he/she/it sees + n.",
+      "example": "He sees the mountain.",
+      "level": "A1",
+      "related": ["see"]
+    },
+    "want": {
+      "pos": "verb",
+      "meaning": "想要",
+      "pattern": "want + n. / want to + verb",
+      "example": "I want to eat.",
+      "level": "A1",
+      "related": ["wants", "need"]
+    },
+    "wants": {
+      "pos": "verb",
+      "meaning": "想要（三单）",
+      "pattern": "he/she/it wants + n.",
+      "example": "She wants water.",
+      "level": "A1",
+      "related": ["want"]
+    },
+    "like": {
+      "pos": "verb",
+      "meaning": "喜欢",
+      "pattern": "like + n. / like to + verb",
+      "example": "I like apples.",
+      "level": "A1",
+      "related": ["likes", "love"]
+    },
+    "likes": {
+      "pos": "verb",
+      "meaning": "喜欢（三单）",
+      "pattern": "he/she/it likes + n.",
+      "example": "He likes music.",
+      "level": "A1",
+      "related": ["like"]
+    },
+    "love": {
+      "pos": "verb",
+      "meaning": "爱",
+      "pattern": "love + n. / love to + verb",
+      "example": "I love you.",
+      "level": "A1",
+      "related": ["like"]
+    },
+    "need": {
+      "pos": "verb",
+      "meaning": "需要",
+      "pattern": "need + n. / need to + verb",
+      "example": "I need help.",
+      "level": "A1",
+      "related": ["needs", "want"]
+    },
+    "needs": {
+      "pos": "verb",
+      "meaning": "需要（三单）",
+      "pattern": "he/she/it needs + n.",
+      "example": "She needs time.",
+      "level": "A1",
+      "related": ["need"]
+    },
+    "help": {
+      "pos": "verb",
+      "meaning": "帮助",
+      "pattern": "help sb. (to) do / help with",
+      "example": "Can you help me?",
+      "level": "A1",
+      "related": ["support"]
+    },
+    "try": {
+      "pos": "verb",
+      "meaning": "尝试",
+      "pattern": "try to + verb / try + n.",
+      "example": "Try again.",
+      "level": "A1",
+      "related": ["attempt"]
+    },
+    "use": {
+      "pos": "verb",
+      "meaning": "使用",
+      "pattern": "use + n. / use for + n.",
+      "example": "I use a computer.",
+      "level": "A1",
+      "related": ["apply"]
+    },
+    "find": {
+      "pos": "verb",
+      "meaning": "找到",
+      "pattern": "find + n. / find out",
+      "example": "I find it interesting.",
+      "level": "A1",
+      "related": ["discover"]
+    },
+    "put": {
+      "pos": "verb",
+      "meaning": "放",
+      "pattern": "put + n. + prep.",
+      "example": "Put the book on the desk.",
+      "level": "A1",
+      "related": ["place"]
+    },
+    "call": {
+      "pos": "verb",
+      "meaning": "叫/打电话",
+      "pattern": "call sb. / call + n.",
+      "example": "Call me later.",
+      "level": "A1",
+      "related": ["phone"]
+    },
+    "ask": {
+      "pos": "verb",
+      "meaning": "问/请求",
+      "pattern": "ask sb. sth. / ask for",
+      "example": "Ask the teacher.",
+      "level": "A1",
+      "related": ["question"]
+    },
+    "open": {
+      "pos": "verb",
+      "meaning": "打开",
+      "pattern": "open + n.",
+      "example": "Open the door.",
+      "level": "A1",
+      "related": ["close"]
+    },
+    "play": {
+      "pos": "verb",
+      "meaning": "玩/播放",
+      "pattern": "play + n. / play with",
+      "example": "I play basketball.",
+      "level": "A1",
+      "related": ["plays"]
+    },
+    "plays": {
+      "pos": "verb",
+      "meaning": "玩（三单）",
+      "pattern": "he/she/it plays + n.",
+      "example": "He plays guitar.",
+      "level": "A1",
+      "related": ["play"]
+    },
+    "run": {
+      "pos": "verb",
+      "meaning": "跑",
+      "pattern": "run to + n. / run away",
+      "example": "I run every morning.",
+      "level": "A1",
+      "related": ["runs", "walk"]
+    },
+    "runs": {
+      "pos": "verb",
+      "meaning": "跑（三单）",
+      "pattern": "he/she/it runs + adv.",
+      "example": "She runs fast.",
+      "level": "A1",
+      "related": ["run"]
+    },
+    "walk": {
+      "pos": "verb",
+      "meaning": "走",
+      "pattern": "walk to + n. / walk + adv.",
+      "example": "I walk to school.",
+      "level": "A1",
+      "related": ["run"]
+    },
+    "eat": {
+      "pos": "verb",
+      "meaning": "吃",
+      "pattern": "eat + n. / eat up",
+      "example": "I eat breakfast at 7.",
+      "level": "A1",
+      "related": ["eats", "drink"]
+    },
+    "eats": {
+      "pos": "verb",
+      "meaning": "吃（三单）",
+      "pattern": "he/she/it eats + n.",
+      "example": "She eats lunch at noon.",
+      "level": "A1",
+      "related": ["eat"]
+    },
+    "drink": {
+      "pos": "verb",
+      "meaning": "喝",
+      "pattern": "drink + n.",
+      "example": "I drink water.",
+      "level": "A1",
+      "related": ["eat"]
+    },
+    "sleep": {
+      "pos": "verb",
+      "meaning": "睡觉",
+      "pattern": "sleep + adv. / go to sleep",
+      "example": "I sleep early.",
+      "level": "A1",
+      "related": ["sleeps", "wake"]
+    },
+    "sleeps": {
+      "pos": "verb",
+      "meaning": "睡觉（三单）",
+      "pattern": "he/she/it sleeps + adv.",
+      "example": "The baby sleeps well.",
+      "level": "A1",
+      "related": ["sleep"]
+    },
+    "sit": {
+      "pos": "verb",
+      "meaning": "坐",
+      "pattern": "sit down / sit on + n.",
+      "example": "Please sit down.",
+      "level": "A1",
+      "related": ["sits", "stand"]
+    },
+    "sits": {
+      "pos": "verb",
+      "meaning": "坐（三单）",
+      "pattern": "he/she/it sits + prep.",
+      "example": "The cat sits on the mat.",
+      "level": "A1",
+      "related": ["sit"]
+    },
+    "stand": {
+      "pos": "verb",
+      "meaning": "站",
+      "pattern": "stand up / stand by",
+      "example": "Stand up, please.",
+      "level": "A1",
+      "related": ["sit"]
+    },
+    "work": {
+      "pos": "verb",
+      "meaning": "工作",
+      "pattern": "work + adv. / work on + n.",
+      "example": "I work hard.",
+      "level": "A1",
+      "related": ["works", "job"]
+    },
+    "works": {
+      "pos": "verb",
+      "meaning": "工作（三单）",
+      "pattern": "he/she/it works + adv.",
+      "example": "She works here.",
+      "level": "A1",
+      "related": ["work"]
+    },
+    "live": {
+      "pos": "verb",
+      "meaning": "住/活",
+      "pattern": "live in + n. / live + adv.",
+      "example": "I live in Beijing.",
+      "level": "A1",
+      "related": ["lives"]
+    },
+    "lives": {
+      "pos": "verb",
+      "meaning": "住（三单）",
+      "pattern": "he/she/it lives in + n.",
+      "example": "He lives alone.",
+      "level": "A1",
+      "related": ["live"]
+    },
+    "learn": {
+      "pos": "verb",
+      "meaning": "学习",
+      "pattern": "learn + n. / learn to do",
+      "example": "I learn English.",
+      "level": "A1",
+      "related": ["learns", "study"]
+    },
+    "learns": {
+      "pos": "verb",
+      "meaning": "学习（三单）",
+      "pattern": "he/she/it learns + n.",
+      "example": "She learns quickly.",
+      "level": "A1",
+      "related": ["learn"]
+    },
+    "study": {
+      "pos": "verb",
+      "meaning": "学习/研究",
+      "pattern": "study + n. / study for",
+      "example": "I study math.",
+      "level": "A1",
+      "related": ["studies", "learn"]
+    },
+    "studies": {
+      "pos": "verb",
+      "meaning": "学习（三单）",
+      "pattern": "he/she/it studies + n.",
+      "example": "He studies hard.",
+      "level": "A1",
+      "related": ["study"]
+    },
+    "read": {
+      "pos": "verb",
+      "meaning": "阅读",
+      "pattern": "read + n. / read about",
+      "example": "I read books every day.",
+      "level": "A1",
+      "related": ["reads", "write"]
+    },
+    "reads": {
+      "pos": "verb",
+      "meaning": "阅读（三单）",
+      "pattern": "he/she/it reads + n.",
+      "example": "She reads novels.",
+      "level": "A1",
+      "related": ["read"]
+    },
+    "write": {
+      "pos": "verb",
+      "meaning": "写",
+      "pattern": "write + n. / write to sb.",
+      "example": "Please write your name.",
+      "level": "A1",
+      "related": ["writes", "read"]
+    },
+    "writes": {
+      "pos": "verb",
+      "meaning": "写（三单）",
+      "pattern": "he/she/it writes + n.",
+      "example": "He writes poems.",
+      "level": "A1",
+      "related": ["write"]
+    },
+    "speak": {
+      "pos": "verb",
+      "meaning": "说/讲",
+      "pattern": "speak to sb. / speak in + n.",
+      "example": "Can you speak English?",
+      "level": "A1",
+      "related": ["speaks", "say", "tell"]
+    },
+    "speaks": {
+      "pos": "verb",
+      "meaning": "说（三单）",
+      "pattern": "he/she/it speaks + n.",
+      "example": "She speaks Chinese.",
+      "level": "A1",
+      "related": ["speak"]
+    },
+    "listen": {
+      "pos": "verb",
+      "meaning": "听",
+      "pattern": "listen to + n.",
+      "example": "Listen to me.",
+      "level": "A1",
+      "related": ["hear"]
+    },
+    "look": {
+      "pos": "verb",
+      "meaning": "看",
+      "pattern": "look at + n. / look like",
+      "example": "Look at the sky.",
+      "level": "A1",
+      "related": ["see", "watch"]
+    },
+    "buy": {
+      "pos": "verb",
+      "meaning": "买",
+      "pattern": "buy + n. / buy sb. sth.",
+      "example": "I buy a new phone.",
+      "level": "A1",
+      "related": ["sell", "pay"]
+    },
+    "sell": {
+      "pos": "verb",
+      "meaning": "卖",
+      "pattern": "sell + n. / sell for + price",
+      "example": "They sell fruit.",
+      "level": "A1",
+      "related": ["buy"]
+    },
+    "teach": {
+      "pos": "verb",
+      "meaning": "教",
+      "pattern": "teach sb. sth. / teach + n.",
+      "example": "I teach English.",
+      "level": "A1",
+      "related": ["teaches", "learn"]
+    },
+    "teaches": {
+      "pos": "verb",
+      "meaning": "教（三单）",
+      "pattern": "he/she/it teaches + n.",
+      "example": "She teaches math.",
+      "level": "A1",
+      "related": ["teach"]
+    },
+    "fly": {
+      "pos": "verb",
+      "meaning": "飞",
+      "pattern": "fly to + n. / fly + adv.",
+      "example": "Birds fly south.",
+      "level": "A1",
+      "related": ["swim"]
+    },
+    "swim": {
+      "pos": "verb",
+      "meaning": "游泳",
+      "pattern": "swim in + n. / go swimming",
+      "example": "I swim every summer.",
+      "level": "A1",
+      "related": ["fly"]
+    },
+    "drive": {
+      "pos": "verb",
+      "meaning": "驾驶",
+      "pattern": "drive + n. / drive to + n.",
+      "example": "I drive to work.",
+      "level": "A1",
+      "related": ["ride"]
+    },
+    "stop": {
+      "pos": "verb",
+      "meaning": "停止",
+      "pattern": "stop + n. / stop doing",
+      "example": "Stop talking!",
+      "level": "A1",
+      "related": ["start"]
+    },
+    "start": {
+      "pos": "verb",
+      "meaning": "开始",
+      "pattern": "start + n. / start to do",
+      "example": "Let's start now.",
+      "level": "A1",
+      "related": ["stop", "begin"]
+    },
+    "move": {
+      "pos": "verb",
+      "meaning": "移动",
+      "pattern": "move to + n. / move + adv.",
+      "example": "Move to the left.",
+      "level": "A1",
+      "related": ["go"]
+    },
+    "turn": {
+      "pos": "verb",
+      "meaning": "转",
+      "pattern": "turn + adv. / turn on/off",
+      "example": "Turn left at the corner.",
+      "level": "A1",
+      "related": ["change"]
+    },
+    "show": {
+      "pos": "verb",
+      "meaning": "展示",
+      "pattern": "show sb. sth. / show + n.",
+      "example": "Show me the way.",
+      "level": "A1",
+      "related": ["display"]
+    },
+    "hear": {
+      "pos": "verb",
+      "meaning": "听见",
+      "pattern": "hear + n. / hear that",
+      "example": "I hear a noise.",
+      "level": "A1",
+      "related": ["listen", "see"]
+    },
+    "feel": {
+      "pos": "verb",
+      "meaning": "感觉",
+      "pattern": "feel + adj. / feel like",
+      "example": "I feel happy.",
+      "level": "A1",
+      "related": ["touch"]
+    },
+    "watch": {
+      "pos": "verb",
+      "meaning": "观看",
+      "pattern": "watch + n. / watch sb. do",
+      "example": "I watch TV.",
+      "level": "A1",
+      "related": ["see", "look"]
+    },
+    "bring": {
+      "pos": "verb",
+      "meaning": "带来",
+      "pattern": "bring + n. / bring to + n.",
+      "example": "Bring your book.",
+      "level": "A1",
+      "related": ["take", "carry"]
+    },
+    "hold": {
+      "pos": "verb",
+      "meaning": "握住/举行",
+      "pattern": "hold + n. / hold on",
+      "example": "Hold my hand.",
+      "level": "A1",
+      "related": ["keep"]
+    },
+    "keep": {
+      "pos": "verb",
+      "meaning": "保持/保留",
+      "pattern": "keep + adj. / keep + n.",
+      "example": "Keep quiet.",
+      "level": "A1",
+      "related": ["hold"]
+    },
+    "let": {
+      "pos": "verb",
+      "meaning": "让",
+      "pattern": "let sb. do sth.",
+      "example": "Let me go.",
+      "level": "A1",
+      "related": ["allow"]
+    },
+    "begin": {
+      "pos": "verb",
+      "meaning": "开始",
+      "pattern": "begin to do / begin with",
+      "example": "Let's begin the class.",
+      "level": "A1",
+      "related": ["start"]
+    },
+    "leave": {
+      "pos": "verb",
+      "meaning": "离开",
+      "pattern": "leave + n. / leave for + n.",
+      "example": "I leave at 8.",
+      "level": "A1",
+      "related": ["go"]
+    },
+    "pay": {
+      "pos": "verb",
+      "meaning": "支付",
+      "pattern": "pay for + n. / pay + price",
+      "example": "I pay the bill.",
+      "level": "A1",
+      "related": ["buy", "spend"]
+    },
+    "meet": {
+      "pos": "verb",
+      "meaning": "遇见/见面",
+      "pattern": "meet sb. / meet at + n.",
+      "example": "Nice to meet you.",
+      "level": "A1",
+      "related": ["see"]
+    },
+    "carry": {
+      "pos": "verb",
+      "meaning": "携带",
+      "pattern": "carry + n. / carry on",
+      "example": "Carry this bag.",
+      "level": "A1",
+      "related": ["bring"]
+    },
+    "pick": {
+      "pos": "verb",
+      "meaning": "挑选/捡",
+      "pattern": "pick up / pick + n.",
+      "example": "Pick up the pen.",
+      "level": "A1",
+      "related": ["choose"]
+    },
+    "wait": {
+      "pos": "verb",
+      "meaning": "等待",
+      "pattern": "wait for + n. / wait to do",
+      "example": "Wait for me.",
+      "level": "A1",
+      "related": ["stay"]
+    },
+    "follow": {
+      "pos": "verb",
+      "meaning": "跟随",
+      "pattern": "follow + n. / follow me",
+      "example": "Follow me, please.",
+      "level": "A1",
+      "related": ["lead"]
+    },
+    "change": {
+      "pos": "verb",
+      "meaning": "改变",
+      "pattern": "change + n. / change into",
+      "example": "Change your mind.",
+      "level": "A1",
+      "related": ["become"]
+    },
+    "believe": {
+      "pos": "verb",
+      "meaning": "相信",
+      "pattern": "believe + n. / believe in",
+      "example": "I believe you.",
+      "level": "A1",
+      "related": ["think", "trust"]
+    },
+    "remember": {
+      "pos": "verb",
+      "meaning": "记住",
+      "pattern": "remember + n. / remember to do",
+      "example": "Remember the date.",
+      "level": "A1",
+      "related": ["forget"]
+    },
+    "forget": {
+      "pos": "verb",
+      "meaning": "忘记",
+      "pattern": "forget + n. / forget to do",
+      "example": "Don't forget the key.",
+      "level": "A1",
+      "related": ["remember"]
+    },
+    "understand": {
+      "pos": "verb",
+      "meaning": "理解",
+      "pattern": "understand + n. / understand that",
+      "example": "I understand now.",
+      "level": "A1",
+      "related": ["know"]
+    },
+    "happen": {
+      "pos": "verb",
+      "meaning": "发生",
+      "pattern": "happen to + n. / sth. happens",
+      "example": "What happened?",
+      "level": "A2",
+      "related": ["occur"]
+    },
+    "seem": {
+      "pos": "verb",
+      "meaning": "似乎",
+      "pattern": "seem + adj. / seem to be",
+      "example": "It seems easy.",
+      "level": "A2",
+      "related": ["appear"]
+    },
+    "become": {
+      "pos": "verb",
+      "meaning": "变成",
+      "pattern": "become + n./adj.",
+      "example": "She became a doctor.",
+      "level": "A2",
+      "related": ["get", "change"]
+    },
+    "enjoy": {
+      "pos": "verb",
+      "meaning": "享受",
+      "pattern": "enjoy + n. / enjoy doing",
+      "example": "I enjoy reading.",
+      "level": "A1",
+      "related": ["like"]
+    },
+    "finish": {
+      "pos": "verb",
+      "meaning": "完成",
+      "pattern": "finish + n. / finish doing",
+      "example": "I finish my homework.",
+      "level": "A1",
+      "related": ["complete", "end"]
+    },
+    "choose": {
+      "pos": "verb",
+      "meaning": "选择",
+      "pattern": "choose + n. / choose between",
+      "example": "Choose your color.",
+      "level": "A2",
+      "related": ["pick", "select"]
+    },
+    "decide": {
+      "pos": "verb",
+      "meaning": "决定",
+      "pattern": "decide to do / decide on + n.",
+      "example": "I decide to go.",
+      "level": "A2",
+      "related": ["choose"]
+    },
+    "hope": {
+      "pos": "verb",
+      "meaning": "希望",
+      "pattern": "hope to do / hope that",
+      "example": "I hope so.",
+      "level": "A1",
+      "related": ["wish", "want"]
+    },
+    "wish": {
+      "pos": "verb",
+      "meaning": "祝愿/希望",
+      "pattern": "wish sb. sth. / wish to do",
+      "example": "I wish you luck.",
+      "level": "A1",
+      "related": ["hope"]
+    },
+    "agree": {
+      "pos": "verb",
+      "meaning": "同意",
+      "pattern": "agree with / agree to + n.",
+      "example": "I agree with you.",
+      "level": "A2",
+      "related": ["accept"]
+    },
+    "explain": {
+      "pos": "verb",
+      "meaning": "解释",
+      "pattern": "explain + n. / explain to sb.",
+      "example": "Explain the rule.",
+      "level": "A2",
+      "related": ["describe"]
+    },
+    "answer": {
+      "pos": "verb",
+      "meaning": "回答",
+      "pattern": "answer + n. / answer the question",
+      "example": "Answer the question.",
+      "level": "A1",
+      "related": ["ask", "reply"]
+    },
+    "send": {
+      "pos": "verb",
+      "meaning": "发送",
+      "pattern": "send + n. / send to sb.",
+      "example": "Send me an email.",
+      "level": "A1",
+      "related": ["receive"]
+    },
+    "receive": {
+      "pos": "verb",
+      "meaning": "收到",
+      "pattern": "receive + n. / receive from",
+      "example": "I received a letter.",
+      "level": "A2",
+      "related": ["send", "get"]
+    },
+    "spend": {
+      "pos": "verb",
+      "meaning": "花费",
+      "pattern": "spend + n. / spend time on",
+      "example": "I spend time reading.",
+      "level": "A1",
+      "related": ["pay", "cost"]
+    },
+    "build": {
+      "pos": "verb",
+      "meaning": "建造",
+      "pattern": "build + n. / build up",
+      "example": "Build a house.",
+      "level": "A1",
+      "related": ["make", "create"]
+    },
+    "break": {
+      "pos": "verb",
+      "meaning": "打破",
+      "pattern": "break + n. / break down",
+      "example": "Don't break the glass.",
+      "level": "A1",
+      "related": ["fix"]
+    },
+    "offer": {
+      "pos": "verb",
+      "meaning": "提供",
+      "pattern": "offer + n. / offer to do",
+      "example": "He offered help.",
+      "level": "A2",
+      "related": ["give", "provide"]
+    },
+    "consider": {
+      "pos": "verb",
+      "meaning": "考虑",
+      "pattern": "consider + n. / consider doing",
+      "example": "Consider the options.",
+      "level": "B1",
+      "related": ["think", "decide"]
+    },
+    "include": {
+      "pos": "verb",
+      "meaning": "包括",
+      "pattern": "include + n.",
+      "example": "The price includes tax.",
+      "level": "A2",
+      "related": ["contain"]
+    },
+    "provide": {
+      "pos": "verb",
+      "meaning": "提供",
+      "pattern": "provide + n. / provide for",
+      "example": "Provide the details.",
+      "level": "A2",
+      "related": ["give", "offer"]
+    },
+    "allow": {
+      "pos": "verb",
+      "meaning": "允许",
+      "pattern": "allow + n. / allow sb. to do",
+      "example": "Allow me to explain.",
+      "level": "A2",
+      "related": ["let", "permit"]
+    },
+    "accept": {
+      "pos": "verb",
+      "meaning": "接受",
+      "pattern": "accept + n. / accept that",
+      "example": "Accept the invitation.",
+      "level": "A2",
+      "related": ["agree", "receive"]
+    },
+    "time": {
+      "pos": "noun",
+      "meaning": "时间",
+      "pattern": "have time / spend time",
+      "example": "Time flies.",
+      "level": "A1",
+      "related": ["hour", "minute"]
+    },
+    "people": {
+      "pos": "noun",
+      "meaning": "人们",
+      "pattern": "many people / people say",
+      "example": "People are friendly.",
+      "level": "A1",
+      "related": ["person", "man"]
+    },
+    "year": {
+      "pos": "noun",
+      "meaning": "年",
+      "pattern": "next year / last year",
+      "example": "This year is 2026.",
+      "level": "A1",
+      "related": ["month", "week"]
+    },
+    "day": {
+      "pos": "noun",
+      "meaning": "天/日",
+      "pattern": "every day / one day",
+      "example": "Have a nice day!",
+      "level": "A1",
+      "related": ["night", "morning"]
+    },
+    "man": {
+      "pos": "noun",
+      "meaning": "男人",
+      "pattern": "a man / the man",
+      "example": "The man is tall.",
+      "level": "A1",
+      "related": ["woman", "person"]
+    },
+    "woman": {
+      "pos": "noun",
+      "meaning": "女人",
+      "pattern": "a woman / the woman",
+      "example": "The woman is kind.",
+      "level": "A1",
+      "related": ["man"]
+    },
+    "child": {
+      "pos": "noun",
+      "meaning": "孩子",
+      "pattern": "a child / children",
+      "example": "The child is playing.",
+      "level": "A1",
+      "related": ["children"]
+    },
+    "children": {
+      "pos": "noun",
+      "meaning": "孩子们",
+      "pattern": "the children / children's",
+      "example": "Children love games.",
+      "level": "A1",
+      "related": ["child"]
+    },
+    "world": {
+      "pos": "noun",
+      "meaning": "世界",
+      "pattern": "around the world / in the world",
+      "example": "Hello, world!",
+      "level": "A1",
+      "related": ["earth"]
+    },
+    "life": {
+      "pos": "noun",
+      "meaning": "生活/生命",
+      "pattern": "in life / a good life",
+      "example": "Life is beautiful.",
+      "level": "A1",
+      "related": ["live"]
+    },
+    "hand": {
+      "pos": "noun",
+      "meaning": "手",
+      "pattern": "by hand / raise one's hand",
+      "example": "Raise your hand.",
+      "level": "A1",
+      "related": ["arm"]
+    },
+    "part": {
+      "pos": "noun",
+      "meaning": "部分",
+      "pattern": "part of + n. / take part in",
+      "example": "Part of the plan.",
+      "level": "A1",
+      "related": ["piece"]
+    },
+    "place": {
+      "pos": "noun",
+      "meaning": "地方",
+      "pattern": "a place / in place of",
+      "example": "This is a nice place.",
+      "level": "A1",
+      "related": ["area", "room"]
+    },
+    "case": {
+      "pos": "noun",
+      "meaning": "情况/案例",
+      "pattern": "in case / in this case",
+      "example": "In case of rain.",
+      "level": "A2",
+      "related": ["situation"]
+    },
+    "week": {
+      "pos": "noun",
+      "meaning": "周",
+      "pattern": "next week / last week",
+      "example": "See you next week.",
+      "level": "A1",
+      "related": ["day", "month"]
+    },
+    "company": {
+      "pos": "noun",
+      "meaning": "公司",
+      "pattern": "a company / work for a company",
+      "example": "The company is big.",
+      "level": "A1",
+      "related": ["business"]
+    },
+    "system": {
+      "pos": "noun",
+      "meaning": "系统",
+      "pattern": "a system / the system",
+      "example": "The system works well.",
+      "level": "A2",
+      "related": ["program"]
+    },
+    "program": {
+      "pos": "noun",
+      "meaning": "程序/节目",
+      "pattern": "a program / TV program",
+      "example": "Watch the program.",
+      "level": "A1",
+      "related": ["system"]
+    },
+    "question": {
+      "pos": "noun",
+      "meaning": "问题",
+      "pattern": "ask a question / answer the question",
+      "example": "Any questions?",
+      "level": "A1",
+      "related": ["answer", "ask"]
+    },
+    "government": {
+      "pos": "noun",
+      "meaning": "政府",
+      "pattern": "the government",
+      "example": "The government decided.",
+      "level": "A2",
+      "related": ["law"]
+    },
+    "number": {
+      "pos": "noun",
+      "meaning": "数字/号码",
+      "pattern": "a number of / number + n.",
+      "example": "My phone number is...",
+      "level": "A1",
+      "related": ["amount"]
+    },
+    "night": {
+      "pos": "noun",
+      "meaning": "夜晚",
+      "pattern": "at night / last night",
+      "example": "Good night!",
+      "level": "A1",
+      "related": ["day", "evening"]
+    },
+    "point": {
+      "pos": "noun",
+      "meaning": "点/要点",
+      "pattern": "a point / point of view",
+      "example": "That's a good point.",
+      "level": "A2",
+      "related": ["idea"]
+    },
+    "home": {
+      "pos": "noun",
+      "meaning": "家",
+      "pattern": "at home / go home",
+      "example": "I go home at 5.",
+      "level": "A1",
+      "related": ["house"]
+    },
+    "water": {
+      "pos": "noun",
+      "meaning": "水",
+      "pattern": "drink water / in the water",
+      "example": "I drink water every day.",
+      "level": "A1",
+      "related": ["drink"]
+    },
+    "room": {
+      "pos": "noun",
+      "meaning": "房间",
+      "pattern": "in the room / a big room",
+      "example": "The room is clean.",
+      "level": "A1",
+      "related": ["house", "place"]
+    },
+    "mother": {
+      "pos": "noun",
+      "meaning": "母亲",
+      "pattern": "my mother / mother's day",
+      "example": "My mother is kind.",
+      "level": "A1",
+      "related": ["father", "parent"]
+    },
+    "father": {
+      "pos": "noun",
+      "meaning": "父亲",
+      "pattern": "my father / father's day",
+      "example": "My father works hard.",
+      "level": "A1",
+      "related": ["mother", "parent"]
+    },
+    "area": {
+      "pos": "noun",
+      "meaning": "区域",
+      "pattern": "in the area / area of",
+      "example": "This area is safe.",
+      "level": "A1",
+      "related": ["place", "room"]
+    },
+    "money": {
+      "pos": "noun",
+      "meaning": "钱",
+      "pattern": "make money / save money",
+      "example": "Money is important.",
+      "level": "A1",
+      "related": ["pay", "price"]
+    },
+    "story": {
+      "pos": "noun",
+      "meaning": "故事",
+      "pattern": "tell a story / a short story",
+      "example": "Tell me a story.",
+      "level": "A1",
+      "related": ["book"]
+    },
+    "fact": {
+      "pos": "noun",
+      "meaning": "事实",
+      "pattern": "in fact / the fact that",
+      "example": "In fact, I agree.",
+      "level": "A2",
+      "related": ["truth"]
+    },
+    "month": {
+      "pos": "noun",
+      "meaning": "月",
+      "pattern": "next month / last month",
+      "example": "This month is June.",
+      "level": "A1",
+      "related": ["year", "week"]
+    },
+    "lot": {
+      "pos": "noun",
+      "meaning": "许多",
+      "pattern": "a lot of / lots of",
+      "example": "A lot of people came.",
+      "level": "A1",
+      "related": ["many", "much"]
+    },
+    "book": {
+      "pos": "noun",
+      "meaning": "书",
+      "pattern": "read a book / write a book",
+      "example": "I am reading a book.",
+      "level": "A1",
+      "related": ["read", "story"]
+    },
+    "eye": {
+      "pos": "noun",
+      "meaning": "眼睛",
+      "pattern": "in one's eyes / eye contact",
+      "example": "She has blue eyes.",
+      "level": "A1",
+      "related": ["see", "look"]
+    },
+    "job": {
+      "pos": "noun",
+      "meaning": "工作",
+      "pattern": "get a job / do a good job",
+      "example": "He has a new job.",
+      "level": "A1",
+      "related": ["work", "career"]
+    },
+    "word": {
+      "pos": "noun",
+      "meaning": "单词/话",
+      "pattern": "a word / in other words",
+      "example": "Learn new words.",
+      "level": "A1",
+      "related": ["language"]
+    },
+    "business": {
+      "pos": "noun",
+      "meaning": "商业/生意",
+      "pattern": "do business / business trip",
+      "example": "Business is good.",
+      "level": "A1",
+      "related": ["company", "work"]
+    },
+    "issue": {
+      "pos": "noun",
+      "meaning": "问题/议题",
+      "pattern": "an issue / the issue of",
+      "example": "That's a big issue.",
+      "level": "A2",
+      "related": ["problem", "question"]
+    },
+    "side": {
+      "pos": "noun",
+      "meaning": "边/面",
+      "pattern": "on the side / side by side",
+      "example": "Sit on my side.",
+      "level": "A1",
+      "related": ["edge"]
+    },
+    "kind": {
+      "pos": "noun",
+      "meaning": "种类",
+      "pattern": "a kind of / all kinds of",
+      "example": "What kind of music?",
+      "level": "A1",
+      "related": ["type"]
+    },
+    "head": {
+      "pos": "noun",
+      "meaning": "头",
+      "pattern": "head of + n. / use one's head",
+      "example": "Shake your head.",
+      "level": "A1",
+      "related": ["brain"]
+    },
+    "house": {
+      "pos": "noun",
+      "meaning": "房子",
+      "pattern": "in the house / a big house",
+      "example": "The house is big.",
+      "level": "A1",
+      "related": ["home", "room"]
+    },
+    "service": {
+      "pos": "noun",
+      "meaning": "服务",
+      "pattern": "customer service / service + n.",
+      "example": "The service is good.",
+      "level": "A1",
+      "related": ["help"]
+    },
+    "friend": {
+      "pos": "noun",
+      "meaning": "朋友",
+      "pattern": "a friend / make friends",
+      "example": "She is my friend.",
+      "level": "A1",
+      "related": ["people"]
+    },
+    "power": {
+      "pos": "noun",
+      "meaning": "力量/权力",
+      "pattern": "in power / the power to do",
+      "example": "Knowledge is power.",
+      "level": "A2",
+      "related": ["force", "energy"]
+    },
+    "hour": {
+      "pos": "noun",
+      "meaning": "小时",
+      "pattern": "an hour / per hour",
+      "example": "Wait an hour.",
+      "level": "A1",
+      "related": ["time", "minute"]
+    },
+    "game": {
+      "pos": "noun",
+      "meaning": "游戏/比赛",
+      "pattern": "play a game / game over",
+      "example": "Let's play a game.",
+      "level": "A1",
+      "related": ["play", "sport"]
+    },
+    "line": {
+      "pos": "noun",
+      "meaning": "线/行",
+      "pattern": "in line / on the line",
+      "example": "Stand in line.",
+      "level": "A1",
+      "related": ["row"]
+    },
+    "end": {
+      "pos": "noun",
+      "meaning": "结束/末端",
+      "pattern": "at the end / in the end",
+      "example": "In the end, we won.",
+      "level": "A1",
+      "related": ["finish", "start"]
+    },
+    "member": {
+      "pos": "noun",
+      "meaning": "成员",
+      "pattern": "a member of / team member",
+      "example": "I am a member.",
+      "level": "A1",
+      "related": ["part"]
+    },
+    "law": {
+      "pos": "noun",
+      "meaning": "法律",
+      "pattern": "by law / against the law",
+      "example": "Obey the law.",
+      "level": "A2",
+      "related": ["rule", "government"]
+    },
+    "car": {
+      "pos": "noun",
+      "meaning": "汽车",
+      "pattern": "drive a car / by car",
+      "example": "I have a car.",
+      "level": "A1",
+      "related": ["drive"]
+    },
+    "city": {
+      "pos": "noun",
+      "meaning": "城市",
+      "pattern": "in the city / city center",
+      "example": "Beijing is a big city.",
+      "level": "A1",
+      "related": ["town"]
+    },
+    "community": {
+      "pos": "noun",
+      "meaning": "社区",
+      "pattern": "the community / community service",
+      "example": "Help the community.",
+      "level": "A2",
+      "related": ["people", "area"]
+    },
+    "name": {
+      "pos": "noun",
+      "meaning": "名字",
+      "pattern": "my name is / by name",
+      "example": "What is your name?",
+      "level": "A1",
+      "related": ["call"]
+    },
+    "president": {
+      "pos": "noun",
+      "meaning": "总统/主席",
+      "pattern": "the president / president of",
+      "example": "The president spoke.",
+      "level": "A2",
+      "related": ["leader"]
+    },
+    "team": {
+      "pos": "noun",
+      "meaning": "团队",
+      "pattern": "a team / team member",
+      "example": "Our team won.",
+      "level": "A1",
+      "related": ["group"]
+    },
+    "minute": {
+      "pos": "noun",
+      "meaning": "分钟",
+      "pattern": "in a minute / wait a minute",
+      "example": "Wait a minute.",
+      "level": "A1",
+      "related": ["time", "hour"]
+    },
+    "idea": {
+      "pos": "noun",
+      "meaning": "想法",
+      "pattern": "a good idea / have an idea",
+      "example": "That's a good idea.",
+      "level": "A1",
+      "related": ["thought", "think"]
+    },
+    "body": {
+      "pos": "noun",
+      "meaning": "身体",
+      "pattern": "body and mind / body language",
+      "example": "Exercise your body.",
+      "level": "A1",
+      "related": ["health"]
+    },
+    "information": {
+      "pos": "noun",
+      "meaning": "信息",
+      "pattern": "information about / for information",
+      "example": "I need more information.",
+      "level": "A2",
+      "related": ["data"]
+    },
+    "back": {
+      "pos": "noun",
+      "meaning": "背面/后面",
+      "pattern": "at the back / go back",
+      "example": "Look back.",
+      "level": "A1",
+      "related": ["front"]
+    },
+    "parent": {
+      "pos": "noun",
+      "meaning": "父/母",
+      "pattern": "my parents / parent of",
+      "example": "My parents are kind.",
+      "level": "A1",
+      "related": ["mother", "father"]
+    },
+    "face": {
+      "pos": "noun",
+      "meaning": "脸/面",
+      "pattern": "face to face / in the face",
+      "example": "Look at my face.",
+      "level": "A1",
+      "related": ["head"]
+    },
+    "level": {
+      "pos": "noun",
+      "meaning": "水平/级别",
+      "pattern": "at the level of / high level",
+      "example": "A high level of skill.",
+      "level": "A2",
+      "related": ["degree"]
+    },
+    "office": {
+      "pos": "noun",
+      "meaning": "办公室",
+      "pattern": "in the office / office worker",
+      "example": "I go to the office.",
+      "level": "A1",
+      "related": ["work"]
+    },
+    "door": {
+      "pos": "noun",
+      "meaning": "门",
+      "pattern": "open the door / at the door",
+      "example": "Close the door.",
+      "level": "A1",
+      "related": ["open"]
+    },
+    "health": {
+      "pos": "noun",
+      "meaning": "健康",
+      "pattern": "in good health / health care",
+      "example": "Health is important.",
+      "level": "A1",
+      "related": ["body"]
+    },
+    "person": {
+      "pos": "noun",
+      "meaning": "人",
+      "pattern": "a person / in person",
+      "example": "She is a nice person.",
+      "level": "A1",
+      "related": ["people", "man"]
+    },
+    "art": {
+      "pos": "noun",
+      "meaning": "艺术",
+      "pattern": "work of art / art class",
+      "example": "I love art.",
+      "level": "A2",
+      "related": ["music"]
+    },
+    "war": {
+      "pos": "noun",
+      "meaning": "战争",
+      "pattern": "at war / go to war",
+      "example": "War is terrible.",
+      "level": "A2",
+      "related": ["peace"]
+    },
+    "history": {
+      "pos": "noun",
+      "meaning": "历史",
+      "pattern": "in history / history of",
+      "example": "History is interesting.",
+      "level": "A2",
+      "related": ["past"]
+    },
+    "party": {
+      "pos": "noun",
+      "meaning": "派对/聚会",
+      "pattern": "a party / go to the party",
+      "example": "Come to my party.",
+      "level": "A1",
+      "related": ["celebration"]
+    },
+    "result": {
+      "pos": "noun",
+      "meaning": "结果",
+      "pattern": "as a result / result of",
+      "example": "The result is good.",
+      "level": "A2",
+      "related": ["outcome"]
+    },
+    "morning": {
+      "pos": "noun",
+      "meaning": "早上",
+      "pattern": "in the morning / tomorrow morning",
+      "example": "Good morning!",
+      "level": "A1",
+      "related": ["day", "night"]
+    },
+    "reason": {
+      "pos": "noun",
+      "meaning": "原因/理由",
+      "pattern": "the reason for / for some reason",
+      "example": "What is the reason?",
+      "level": "A2",
+      "related": ["because", "cause"]
+    },
+    "research": {
+      "pos": "noun",
+      "meaning": "研究",
+      "pattern": "do research / research on",
+      "example": "Do more research.",
+      "level": "B1",
+      "related": ["study"]
+    },
+    "girl": {
+      "pos": "noun",
+      "meaning": "女孩",
+      "pattern": "a girl / the girl",
+      "example": "The girl is smart.",
+      "level": "A1",
+      "related": ["boy", "woman"]
+    },
+    "guy": {
+      "pos": "noun",
+      "meaning": "家伙/伙计",
+      "pattern": "a guy / you guys",
+      "example": "He is a nice guy.",
+      "level": "A1",
+      "related": ["man"]
+    },
+    "moment": {
+      "pos": "noun",
+      "meaning": "时刻",
+      "pattern": "at the moment / in a moment",
+      "example": "Just a moment.",
+      "level": "A1",
+      "related": ["time", "minute"]
+    },
+    "air": {
+      "pos": "noun",
+      "meaning": "空气",
+      "pattern": "in the air / fresh air",
+      "example": "Breathe fresh air.",
+      "level": "A1",
+      "related": ["wind"]
+    },
+    "teacher": {
+      "pos": "noun",
+      "meaning": "老师",
+      "pattern": "a teacher / English teacher",
+      "example": "She is a teacher.",
+      "level": "A1",
+      "related": ["teach", "school"]
+    },
+    "force": {
+      "pos": "noun",
+      "meaning": "力量/武力",
+      "pattern": "by force / police force",
+      "example": "Use force if needed.",
+      "level": "A2",
+      "related": ["power"]
+    },
+    "education": {
+      "pos": "noun",
+      "meaning": "教育",
+      "pattern": "higher education / education system",
+      "example": "Education matters.",
+      "level": "A2",
+      "related": ["learn", "school"]
+    },
+    "cat": {
+      "pos": "noun",
+      "meaning": "猫",
+      "pattern": "a cat / the cat's tail",
+      "example": "The cat sleeps on the sofa.",
+      "level": "A1",
+      "related": ["dog"]
+    },
+    "good": {
+      "pos": "adjective",
+      "meaning": "好的",
+      "pattern": "good at / good for",
+      "example": "She is a good student.",
+      "level": "A1",
+      "related": ["great", "best"]
+    },
+    "new": {
+      "pos": "adjective",
+      "meaning": "新的",
+      "pattern": "new to + n. / brand new",
+      "example": "I have a new phone.",
+      "level": "A1",
+      "related": ["fresh"]
+    },
+    "first": {
+      "pos": "adjective",
+      "meaning": "第一的",
+      "pattern": "first time / at first",
+      "example": "This is my first visit.",
+      "level": "A1",
+      "related": ["last"]
+    },
+    "last": {
+      "pos": "adjective",
+      "meaning": "最后的",
+      "pattern": "last time / at last",
+      "example": "He was the last one.",
+      "level": "A1",
+      "related": ["first"]
+    },
+    "long": {
+      "pos": "adjective",
+      "meaning": "长的",
+      "pattern": "a long time / as long as",
+      "example": "It's a long story.",
+      "level": "A1",
+      "related": ["short"]
+    },
+    "great": {
+      "pos": "adjective",
+      "meaning": "伟大的/很棒的",
+      "pattern": "great at / a great deal",
+      "example": "That's great!",
+      "level": "A1",
+      "related": ["good", "big"]
+    },
+    "little": {
+      "pos": "adjective",
+      "meaning": "小的/少的",
+      "pattern": "a little / little time",
+      "example": "I have a little time.",
+      "level": "A1",
+      "related": ["small", "few"]
+    },
+    "own": {
+      "pos": "adjective",
+      "meaning": "自己的",
+      "pattern": "one's own + n.",
+      "example": "I have my own room.",
+      "level": "A1",
+      "related": ["my"]
+    },
+    "old": {
+      "pos": "adjective",
+      "meaning": "老的/旧的",
+      "pattern": "how old / old friend",
+      "example": "The house is old.",
+      "level": "A1",
+      "related": ["new", "young"]
+    },
+    "right": {
+      "pos": "adjective",
+      "meaning": "正确的/右边的",
+      "pattern": "be right / right now",
+      "example": "You are right.",
+      "level": "A1",
+      "related": ["wrong", "correct"]
+    },
+    "big": {
+      "pos": "adjective",
+      "meaning": "大的",
+      "pattern": "a big + n. / big enough",
+      "example": "The elephant is big.",
+      "level": "A1",
+      "related": ["large", "huge"]
+    },
+    "high": {
+      "pos": "adjective",
+      "meaning": "高的",
+      "pattern": "high school / high level",
+      "example": "The mountain is high.",
+      "level": "A1",
+      "related": ["tall", "low"]
+    },
+    "different": {
+      "pos": "adjective",
+      "meaning": "不同的",
+      "pattern": "different from / different kinds",
+      "example": "We are different.",
+      "level": "A2",
+      "related": ["same", "similar"]
+    },
+    "small": {
+      "pos": "adjective",
+      "meaning": "小的",
+      "pattern": "a small + n. / small enough",
+      "example": "The room is small.",
+      "level": "A1",
+      "related": ["little", "big"]
+    },
+    "large": {
+      "pos": "adjective",
+      "meaning": "大的",
+      "pattern": "a large + n. / a large number",
+      "example": "A large group came.",
+      "level": "A1",
+      "related": ["big", "huge"]
+    },
+    "next": {
+      "pos": "adjective",
+      "meaning": "下一个的",
+      "pattern": "next time / next to",
+      "example": "See you next week.",
+      "level": "A1",
+      "related": ["last"]
+    },
+    "early": {
+      "pos": "adjective",
+      "meaning": "早的",
+      "pattern": "early morning / too early",
+      "example": "I wake up early.",
+      "level": "A1",
+      "related": ["late"]
+    },
+    "young": {
+      "pos": "adjective",
+      "meaning": "年轻的",
+      "pattern": "young people / too young",
+      "example": "She is young and smart.",
+      "level": "A1",
+      "related": ["old"]
+    },
+    "important": {
+      "pos": "adjective",
+      "meaning": "重要的",
+      "pattern": "important to / it is important that",
+      "example": "This is important.",
+      "level": "A2",
+      "related": ["necessary", "big"]
+    },
+    "few": {
+      "pos": "adjective",
+      "meaning": "很少的",
+      "pattern": "a few / very few",
+      "example": "A few people came.",
+      "level": "A1",
+      "related": ["little", "many"]
+    },
+    "public": {
+      "pos": "adjective",
+      "meaning": "公共的",
+      "pattern": "public school / in public",
+      "example": "Don't talk in public.",
+      "level": "A2",
+      "related": ["private"]
+    },
+    "bad": {
+      "pos": "adjective",
+      "meaning": "坏的",
+      "pattern": "bad at / bad for",
+      "example": "The weather is bad.",
+      "level": "A1",
+      "related": ["good", "wrong"]
+    },
+    "same": {
+      "pos": "adjective",
+      "meaning": "相同的",
+      "pattern": "the same as / at the same time",
+      "example": "We are the same age.",
+      "level": "A1",
+      "related": ["different", "similar"]
+    },
+    "able": {
+      "pos": "adjective",
+      "meaning": "能够的",
+      "pattern": "be able to + verb",
+      "example": "I am able to help.",
+      "level": "A2",
+      "related": ["can"]
+    },
+    "human": {
+      "pos": "adjective",
+      "meaning": "人类的",
+      "pattern": "human being / human rights",
+      "example": "Human nature is complex.",
+      "level": "B1",
+      "related": ["person"]
+    },
+    "local": {
+      "pos": "adjective",
+      "meaning": "当地的",
+      "pattern": "local people / local area",
+      "example": "The local food is great.",
+      "level": "A2",
+      "related": ["area"]
+    },
+    "late": {
+      "pos": "adjective",
+      "meaning": "迟的/晚的",
+      "pattern": "be late for / late at night",
+      "example": "Don't be late.",
+      "level": "A1",
+      "related": ["early"]
+    },
+    "hard": {
+      "pos": "adjective",
+      "meaning": "困难的/硬的",
+      "pattern": "hard work / study hard",
+      "example": "The test was hard.",
+      "level": "A1",
+      "related": ["difficult", "easy"]
+    },
+    "better": {
+      "pos": "adjective",
+      "meaning": "更好的",
+      "pattern": "better than / had better",
+      "example": "This is better.",
+      "level": "A1",
+      "related": ["good", "best"]
+    },
+    "best": {
+      "pos": "adjective",
+      "meaning": "最好的",
+      "pattern": "the best / do one's best",
+      "example": "She is the best.",
+      "level": "A1",
+      "related": ["good", "better"]
+    },
+    "free": {
+      "pos": "adjective",
+      "meaning": "自由的/免费的",
+      "pattern": "for free / free time",
+      "example": "The ticket is free.",
+      "level": "A1",
+      "related": ["cost"]
+    },
+    "strong": {
+      "pos": "adjective",
+      "meaning": "强壮的",
+      "pattern": "strong enough / strong wind",
+      "example": "He is very strong.",
+      "level": "A1",
+      "related": ["weak", "power"]
+    },
+    "possible": {
+      "pos": "adjective",
+      "meaning": "可能的",
+      "pattern": "as...as possible / if possible",
+      "example": "Is it possible?",
+      "level": "A2",
+      "related": ["likely", "able"]
+    },
+    "common": {
+      "pos": "adjective",
+      "meaning": "常见的",
+      "pattern": "common sense / in common",
+      "example": "It's very common.",
+      "level": "A2",
+      "related": ["usual"]
+    },
+    "full": {
+      "pos": "adjective",
+      "meaning": "满的",
+      "pattern": "full of / be full",
+      "example": "The cup is full.",
+      "level": "A1",
+      "related": ["empty"]
+    },
+    "special": {
+      "pos": "adjective",
+      "meaning": "特别的",
+      "pattern": "special + n. / nothing special",
+      "example": "Today is special.",
+      "level": "A2",
+      "related": ["different"]
+    },
+    "easy": {
+      "pos": "adjective",
+      "meaning": "容易的",
+      "pattern": "easy to do / take it easy",
+      "example": "The question is easy.",
+      "level": "A1",
+      "related": ["hard", "simple"]
+    },
+    "clear": {
+      "pos": "adjective",
+      "meaning": "清晰的",
+      "pattern": "clear about / make clear",
+      "example": "The water is clear.",
+      "level": "A2",
+      "related": ["obvious"]
+    },
+    "sure": {
+      "pos": "adjective",
+      "meaning": "确定的",
+      "pattern": "be sure / make sure",
+      "example": "I am sure.",
+      "level": "A1",
+      "related": ["certain"]
+    },
+    "real": {
+      "pos": "adjective",
+      "meaning": "真实的",
+      "pattern": "real life / real time",
+      "example": "Is it real?",
+      "level": "A1",
+      "related": ["true"]
+    },
+    "simple": {
+      "pos": "adjective",
+      "meaning": "简单的",
+      "pattern": "simple + n. / keep simple",
+      "example": "Keep it simple.",
+      "level": "A1",
+      "related": ["easy", "complex"]
+    },
+    "quiet": {
+      "pos": "adjective",
+      "meaning": "安静的",
+      "pattern": "keep quiet / very quiet",
+      "example": "The room is quiet.",
+      "level": "A1",
+      "related": ["loud"]
+    },
+    "dark": {
+      "pos": "adjective",
+      "meaning": "黑暗的",
+      "pattern": "in the dark / dark night",
+      "example": "It's getting dark.",
+      "level": "A1",
+      "related": ["light"]
+    },
+    "hot": {
+      "pos": "adjective",
+      "meaning": "热的",
+      "pattern": "hot weather / too hot",
+      "example": "The water is hot.",
+      "level": "A1",
+      "related": ["cold", "warm"]
+    },
+    "cold": {
+      "pos": "adjective",
+      "meaning": "冷的",
+      "pattern": "cold weather / catch a cold",
+      "example": "I feel cold.",
+      "level": "A1",
+      "related": ["hot", "cool"]
+    },
+    "happy": {
+      "pos": "adjective",
+      "meaning": "快乐的",
+      "pattern": "happy about / happy to do",
+      "example": "I am happy.",
+      "level": "A1",
+      "related": ["sad", "glad"]
+    },
+    "sad": {
+      "pos": "adjective",
+      "meaning": "悲伤的",
+      "pattern": "feel sad / sad news",
+      "example": "She looks sad.",
+      "level": "A1",
+      "related": ["happy", "unhappy"]
+    },
+    "beautiful": {
+      "pos": "adjective",
+      "meaning": "美丽的",
+      "pattern": "beautiful + n. / how beautiful",
+      "example": "What a beautiful day!",
+      "level": "A1",
+      "related": ["pretty", "nice"]
+    },
+    "nice": {
+      "pos": "adjective",
+      "meaning": "好的/友好的",
+      "pattern": "nice to meet you / nice + n.",
+      "example": "Nice to meet you.",
+      "level": "A1",
+      "related": ["good", "kind"]
+    },
+    "true": {
+      "pos": "adjective",
+      "meaning": "真实的",
+      "pattern": "come true / be true",
+      "example": "Is it true?",
+      "level": "A1",
+      "related": ["real", "right"]
+    },
+    "main": {
+      "pos": "adjective",
+      "meaning": "主要的",
+      "pattern": "main reason / main idea",
+      "example": "What is the main point?",
+      "level": "A2",
+      "related": ["important"]
+    },
+    "certain": {
+      "pos": "adjective",
+      "meaning": "确定的/某些",
+      "pattern": "certain about / a certain + n.",
+      "example": "I am certain.",
+      "level": "A2",
+      "related": ["sure"]
+    },
+    "difficult": {
+      "pos": "adjective",
+      "meaning": "困难的",
+      "pattern": "difficult to do / it is difficult that",
+      "example": "The exam is difficult.",
+      "level": "A2",
+      "related": ["hard", "easy"]
+    },
+    "available": {
+      "pos": "adjective",
+      "meaning": "可用的",
+      "pattern": "available for / be available",
+      "example": "Is the room available?",
+      "level": "B1",
+      "related": ["free"]
+    },
+    "likely": {
+      "pos": "adjective",
+      "meaning": "可能的",
+      "pattern": "likely to do / most likely",
+      "example": "It is likely to rain.",
+      "level": "A2",
+      "related": ["possible", "probable"]
+    },
+    "short": {
+      "pos": "adjective",
+      "meaning": "短的/矮的",
+      "pattern": "short time / in short",
+      "example": "The movie is short.",
+      "level": "A1",
+      "related": ["long", "tall"]
+    },
+    "medical": {
+      "pos": "adjective",
+      "meaning": "医学的",
+      "pattern": "medical care / medical school",
+      "example": "He needs medical help.",
+      "level": "B1",
+      "related": ["health"]
+    },
+    "current": {
+      "pos": "adjective",
+      "meaning": "当前的",
+      "pattern": "current situation / current year",
+      "example": "The current plan is fine.",
+      "level": "B1",
+      "related": ["present"]
+    },
+    "wrong": {
+      "pos": "adjective",
+      "meaning": "错误的",
+      "pattern": "go wrong / be wrong",
+      "example": "Something is wrong.",
+      "level": "A1",
+      "related": ["right", "bad"]
+    },
+    "private": {
+      "pos": "adjective",
+      "meaning": "私人的",
+      "pattern": "private life / in private",
+      "example": "This is private.",
+      "level": "A2",
+      "related": ["public"]
+    },
+    "past": {
+      "pos": "adjective",
+      "meaning": "过去的",
+      "pattern": "in the past / past + n.",
+      "example": "In the past, things were different.",
+      "level": "A2",
+      "related": ["history"]
+    },
+    "foreign": {
+      "pos": "adjective",
+      "meaning": "外国的",
+      "pattern": "foreign language / foreign country",
+      "example": "She speaks a foreign language.",
+      "level": "A2",
+      "related": ["international"]
+    },
+    "fine": {
+      "pos": "adjective",
+      "meaning": "好的/罚款",
+      "pattern": "I'm fine / fine weather",
+      "example": "I'm fine, thanks.",
+      "level": "A1",
+      "related": ["good", "ok"]
+    },
+    "funny": {
+      "pos": "adjective",
+      "meaning": "有趣的",
+      "pattern": "funny + n. / it's funny that",
+      "example": "That's funny!",
+      "level": "A1",
+      "related": ["interesting"]
+    },
+    "serious": {
+      "pos": "adjective",
+      "meaning": "严肃的/严重的",
+      "pattern": "serious about / serious problem",
+      "example": "This is serious.",
+      "level": "A2",
+      "related": ["important"]
+    },
+    "huge": {
+      "pos": "adjective",
+      "meaning": "巨大的",
+      "pattern": "a huge + n. / huge amount",
+      "example": "The building is huge.",
+      "level": "A2",
+      "related": ["big", "large"]
+    },
+    "rich": {
+      "pos": "adjective",
+      "meaning": "富有的",
+      "pattern": "rich in / get rich",
+      "example": "She is very rich.",
+      "level": "A1",
+      "related": ["poor", "wealthy"]
+    },
+    "afraid": {
+      "pos": "adjective",
+      "meaning": "害怕的",
+      "pattern": "be afraid of / be afraid to do",
+      "example": "Don't be afraid.",
+      "level": "A1",
+      "related": ["scared", "fear"]
+    },
+    "alive": {
+      "pos": "adjective",
+      "meaning": "活着的",
+      "pattern": "stay alive / be alive",
+      "example": "The bird is alive.",
+      "level": "A2",
+      "related": ["live", "dead"]
+    },
+    "angry": {
+      "pos": "adjective",
+      "meaning": "生气的",
+      "pattern": "be angry with / get angry",
+      "example": "She is angry.",
+      "level": "A1",
+      "related": ["mad"]
+    },
+    "hungry": {
+      "pos": "adjective",
+      "meaning": "饥饿的",
+      "pattern": "be hungry / go hungry",
+      "example": "I am hungry.",
+      "level": "A1",
+      "related": ["eat"]
+    },
+    "tired": {
+      "pos": "adjective",
+      "meaning": "疲倦的",
+      "pattern": "be tired of / get tired",
+      "example": "I am tired.",
+      "level": "A1",
+      "related": ["sleep", "exhausted"]
+    },
+    "busy": {
+      "pos": "adjective",
+      "meaning": "忙的",
+      "pattern": "be busy with / busy doing",
+      "example": "I am busy now.",
+      "level": "A1",
+      "related": ["free"]
+    },
+    "ready": {
+      "pos": "adjective",
+      "meaning": "准备好的",
+      "pattern": "be ready for / get ready",
+      "example": "Are you ready?",
+      "level": "A1",
+      "related": ["prepare"]
+    },
+    "careful": {
+      "pos": "adjective",
+      "meaning": "小心的",
+      "pattern": "be careful / careful with",
+      "example": "Be careful!",
+      "level": "A1",
+      "related": ["safe"]
+    },
+    "useful": {
+      "pos": "adjective",
+      "meaning": "有用的",
+      "pattern": "useful for / be useful",
+      "example": "This tool is useful.",
+      "level": "A2",
+      "related": ["helpful"]
+    },
+    "popular": {
+      "pos": "adjective",
+      "meaning": "受欢迎的",
+      "pattern": "popular with / popular among",
+      "example": "The song is popular.",
+      "level": "A2",
+      "related": ["common"]
+    },
+    "not": {
+      "pos": "adverb",
+      "meaning": "不",
+      "pattern": "not + verb / not at all",
+      "example": "I do not know.",
+      "level": "A1",
+      "related": ["no"]
+    },
+    "also": {
+      "pos": "adverb",
+      "meaning": "也",
+      "pattern": "also + verb / not only...but also",
+      "example": "I also like tea.",
+      "level": "A1",
+      "related": ["too"]
+    },
+    "very": {
+      "pos": "adverb",
+      "meaning": "非常",
+      "pattern": "very + adj./adv.",
+      "example": "She is very kind.",
+      "level": "A1",
+      "related": ["really", "quite"]
+    },
+    "often": {
+      "pos": "adverb",
+      "meaning": "经常",
+      "pattern": "often + verb / how often",
+      "example": "I often read books.",
+      "level": "A1",
+      "related": ["usually", "sometimes"]
+    },
+    "then": {
+      "pos": "adverb",
+      "meaning": "然后/那时",
+      "pattern": "and then / since then",
+      "example": "Then let's go.",
+      "level": "A1",
+      "related": ["next"]
+    },
+    "never": {
+      "pos": "adverb",
+      "meaning": "从不",
+      "pattern": "never + verb",
+      "example": "I never give up.",
+      "level": "A1",
+      "related": ["always"]
+    },
+    "always": {
+      "pos": "adverb",
+      "meaning": "总是",
+      "pattern": "always + verb",
+      "example": "She always smiles.",
+      "level": "A1",
+      "related": ["never", "usually"]
+    },
+    "sometimes": {
+      "pos": "adverb",
+      "meaning": "有时",
+      "pattern": "sometimes + verb",
+      "example": "I sometimes walk.",
+      "level": "A1",
+      "related": ["often", "usually"]
+    },
+    "here": {
+      "pos": "adverb",
+      "meaning": "这里",
+      "pattern": "come here / right here",
+      "example": "Come here.",
+      "level": "A1",
+      "related": ["there"]
+    },
+    "there": {
+      "pos": "adverb",
+      "meaning": "那里",
+      "pattern": "over there / go there",
+      "example": "Look over there.",
+      "level": "A1",
+      "related": ["here"]
+    },
+    "now": {
+      "pos": "adverb",
+      "meaning": "现在",
+      "pattern": "right now / just now",
+      "example": "Do it now.",
+      "level": "A1",
+      "related": ["then"]
+    },
+    "again": {
+      "pos": "adverb",
+      "meaning": "再次",
+      "pattern": "try again / once again",
+      "example": "Try again.",
+      "level": "A1",
+      "related": ["repeat"]
+    },
+    "too": {
+      "pos": "adverb",
+      "meaning": "也/太",
+      "pattern": "too + adj. / me too",
+      "example": "I like it too.",
+      "level": "A1",
+      "related": ["also", "very"]
+    },
+    "really": {
+      "pos": "adverb",
+      "meaning": "真正地",
+      "pattern": "really + adj. / really?",
+      "example": "Really? That's great!",
+      "level": "A1",
+      "related": ["very"]
+    },
+    "almost": {
+      "pos": "adverb",
+      "meaning": "几乎",
+      "pattern": "almost + adj./verb",
+      "example": "I almost forgot.",
+      "level": "A2",
+      "related": ["nearly"]
+    },
+    "enough": {
+      "pos": "adverb",
+      "meaning": "足够地",
+      "pattern": "adj. + enough / enough + n.",
+      "example": "Good enough.",
+      "level": "A1",
+      "related": ["sufficient"]
+    },
+    "even": {
+      "pos": "adverb",
+      "meaning": "甚至",
+      "pattern": "even + adj./verb",
+      "example": "Even a child knows.",
+      "level": "A2",
+      "related": ["still"]
+    },
+    "just": {
+      "pos": "adverb",
+      "meaning": "只是/刚刚",
+      "pattern": "just now / just like",
+      "example": "I just arrived.",
+      "level": "A1",
+      "related": ["only"]
+    },
+    "already": {
+      "pos": "adverb",
+      "meaning": "已经",
+      "pattern": "already + verb",
+      "example": "I already finished.",
+      "level": "A2",
+      "related": ["yet"]
+    },
+    "ever": {
+      "pos": "adverb",
+      "meaning": "曾经",
+      "pattern": "have ever + p.p. / ever since",
+      "example": "Have you ever been there?",
+      "level": "A2",
+      "related": ["never"]
+    },
+    "quickly": {
+      "pos": "adverb",
+      "meaning": "快速地",
+      "pattern": "do sth. quickly",
+      "example": "Run quickly!",
+      "level": "A1",
+      "related": ["fast", "slowly"]
+    },
+    "slowly": {
+      "pos": "adverb",
+      "meaning": "缓慢地",
+      "pattern": "do sth. slowly",
+      "example": "Walk slowly.",
+      "level": "A1",
+      "related": ["quickly"]
+    },
+    "usually": {
+      "pos": "adverb",
+      "meaning": "通常",
+      "pattern": "usually + verb",
+      "example": "I usually wake up at 7.",
+      "level": "A1",
+      "related": ["often", "always"]
+    },
+    "actually": {
+      "pos": "adverb",
+      "meaning": "实际上",
+      "pattern": "actually + verb",
+      "example": "Actually, I agree.",
+      "level": "A2",
+      "related": ["in fact"]
+    },
+    "especially": {
+      "pos": "adverb",
+      "meaning": "尤其",
+      "pattern": "especially + adj.",
+      "example": "It's especially cold today.",
+      "level": "B1",
+      "related": ["particularly"]
+    },
+    "probably": {
+      "pos": "adverb",
+      "meaning": "可能",
+      "pattern": "probably + verb",
+      "example": "It will probably rain.",
+      "level": "A2",
+      "related": ["maybe", "likely"]
+    },
+    "certainly": {
+      "pos": "adverb",
+      "meaning": "当然",
+      "pattern": "certainly + verb",
+      "example": "Certainly, I can help.",
+      "level": "A2",
+      "related": ["surely"]
+    },
+    "quite": {
+      "pos": "adverb",
+      "meaning": "相当",
+      "pattern": "quite + adj.",
+      "example": "It's quite good.",
+      "level": "A2",
+      "related": ["very", "rather"]
+    },
+    "perhaps": {
+      "pos": "adverb",
+      "meaning": "也许",
+      "pattern": "perhaps + clause",
+      "example": "Perhaps it's true.",
+      "level": "A2",
+      "related": ["maybe", "probably"]
+    },
+    "instead": {
+      "pos": "adverb",
+      "meaning": "代替",
+      "pattern": "instead of + n./doing",
+      "example": "Use this instead.",
+      "level": "A2",
+      "related": ["rather"]
+    },
+    "together": {
+      "pos": "adverb",
+      "meaning": "一起",
+      "pattern": "together with / get together",
+      "example": "Let's go together.",
+      "level": "A1",
+      "related": ["with"]
+    },
+    "away": {
+      "pos": "adverb",
+      "meaning": "离开",
+      "pattern": "go away / far away",
+      "example": "Go away!",
+      "level": "A1",
+      "related": ["off"]
+    },
+    "still": {
+      "pos": "adverb",
+      "meaning": "仍然",
+      "pattern": "still + verb",
+      "example": "I still remember.",
+      "level": "A1",
+      "related": ["yet"]
+    },
+    "well": {
+      "pos": "adverb",
+      "meaning": "好地",
+      "pattern": "do well in / as well",
+      "example": "She sings well.",
+      "level": "A1",
+      "related": ["good"]
+    },
+    "only": {
+      "pos": "adverb",
+      "meaning": "只/仅",
+      "pattern": "only + n./verb",
+      "example": "I only have one.",
+      "level": "A1",
+      "related": ["just"]
+    },
+    "yet": {
+      "pos": "adverb",
+      "meaning": "还/然而",
+      "pattern": "not yet / and yet",
+      "example": "I haven't finished yet.",
+      "level": "A1",
+      "related": ["already", "still"]
+    },
+    "soon": {
+      "pos": "adverb",
+      "meaning": "很快",
+      "pattern": "as soon as / very soon",
+      "example": "See you soon.",
+      "level": "A1",
+      "related": ["quickly"]
+    },
+    "today": {
+      "pos": "adverb",
+      "meaning": "今天",
+      "pattern": "today + verb",
+      "example": "I am busy today.",
+      "level": "A1",
+      "related": ["yesterday", "tomorrow"]
+    },
+    "tomorrow": {
+      "pos": "adverb",
+      "meaning": "明天",
+      "pattern": "tomorrow morning / see you tomorrow",
+      "example": "See you tomorrow.",
+      "level": "A1",
+      "related": ["today", "yesterday"]
+    },
+    "yesterday": {
+      "pos": "adverb",
+      "meaning": "昨天",
+      "pattern": "yesterday + verb",
+      "example": "I went there yesterday.",
+      "level": "A1",
+      "related": ["today", "tomorrow"]
+    }
+  }
+}

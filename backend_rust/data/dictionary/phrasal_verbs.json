@@ -1,0 +1,1885 @@
+{
+  "category": "phrasal_verbs",
+  "entries": {
+    "break out": {
+      "pos": "phrasal verb",
+      "meaning": "爆发",
+      "pattern": "break out",
+      "example": "A fire broke out in the building.",
+      "example_translation": "楼里发生了火灾。",
+      "level": "B1",
+      "related": [
+        "break down",
+        "break up",
+        "break in"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "erupt",
+        "escape"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "pull over": {
+      "pos": "phrasal verb",
+      "meaning": "靠边停车",
+      "pattern": "pull over",
+      "example": "The officer asked him to pull over.",
+      "example_translation": "警察让他靠边停车。",
+      "level": "B1",
+      "related": [
+        "pull through"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "stop"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "low",
+      "notes": ""
+    },
+    "fill out": {
+      "pos": "phrasal verb",
+      "meaning": "填写（表格）",
+      "pattern": "fill out + n.",
+      "example": "Fill out the application form.",
+      "example_translation": "填写申请表。",
+      "level": "A2",
+      "related": [
+        "fill in"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "complete"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "bring up": {
+      "pos": "phrasal verb",
+      "meaning": "提出；抚养",
+      "pattern": "bring up + n.",
+      "example": "She brought up an important issue.",
+      "example_translation": "她提出了一个重要问题。",
+      "level": "B1",
+      "related": [
+        "bring about",
+        "bring in"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "raise",
+        "mention"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "carry out": {
+      "pos": "phrasal verb",
+      "meaning": "执行；实施",
+      "pattern": "carry out + n.",
+      "example": "We need to carry out the plan.",
+      "example_translation": "我们需要执行这个计划。",
+      "level": "B1",
+      "related": [
+        "carry on"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "execute",
+        "implement"
+      ],
+      "antonyms": [],
+      "register": "formal",
+      "frequency": "medium",
+      "notes": "常用于正式/商业语境"
+    },
+    "wind up": {
+      "pos": "phrasal verb",
+      "meaning": "最终；结束",
+      "pattern": "wind up (+ v-ing)",
+      "example": "We wound up staying at home.",
+      "example_translation": "我们最终待在了家里。",
+      "level": "B1",
+      "related": [
+        "end up"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "finish",
+        "end"
+      ],
+      "antonyms": [],
+      "register": "informal",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "bring about": {
+      "pos": "phrasal verb",
+      "meaning": "导致",
+      "pattern": "bring about + n.",
+      "example": "The reform brought about great changes.",
+      "example_translation": "改革带来了巨大的变化。",
+      "level": "B1",
+      "related": [
+        "bring up",
+        "bring in"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "cause",
+        "produce"
+      ],
+      "antonyms": [],
+      "register": "formal",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "take over": {
+      "pos": "phrasal verb",
+      "meaning": "接管",
+      "pattern": "take over + n.",
+      "example": "She will take over the project.",
+      "example_translation": "她会接管这个项目。",
+      "level": "B1",
+      "related": [
+        "take off",
+        "take up",
+        "take on",
+        "take out",
+        "take in"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "assume control",
+        "acquire"
+      ],
+      "antonyms": [],
+      "register": "formal",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "sit on": {
+      "pos": "phrasal verb",
+      "meaning": "坐在…上；拖延",
+      "pattern": "sit on + n.",
+      "example": "The cat sits on the mat.",
+      "example_translation": "猫坐在垫子上。",
+      "level": "A1",
+      "related": [
+        "sit down"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "delay",
+        "suppress"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "low",
+      "notes": ""
+    },
+    "let down": {
+      "pos": "phrasal verb",
+      "meaning": "使失望",
+      "pattern": "let + n. + down",
+      "example": "Don't let me down.",
+      "example_translation": "别让我失望。",
+      "level": "B1",
+      "related": [
+        "let go"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "disappoint"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": "可分开：let sb down"
+    },
+    "run away": {
+      "pos": "phrasal verb",
+      "meaning": "逃跑",
+      "pattern": "run away (from + n.)",
+      "example": "The dog ran away from home.",
+      "example_translation": "狗从家里跑掉了。",
+      "level": "A2",
+      "related": [
+        "run out of",
+        "run into",
+        "get away"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "flee",
+        "escape"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "come up with": {
+      "pos": "phrasal verb",
+      "meaning": "想出；提出",
+      "pattern": "come up with + n.",
+      "example": "She came up with a great idea.",
+      "example_translation": "她想出了个好主意。",
+      "level": "B1",
+      "related": [
+        "come across",
+        "come along",
+        "come back",
+        "come down",
+        "come in"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "devise",
+        "propose"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "high",
+      "notes": "主语是人，表示想出办法/主意"
+    },
+    "go over": {
+      "pos": "phrasal verb",
+      "meaning": "复习；仔细检查",
+      "pattern": "go over + n.",
+      "example": "Let's go over the plan again.",
+      "example_translation": "让我们再检查一下计划。",
+      "level": "B1",
+      "related": [
+        "go on",
+        "go through",
+        "go out",
+        "go off"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "review",
+        "check"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "run out of": {
+      "pos": "phrasal verb",
+      "meaning": "用完",
+      "pattern": "run out of + n.",
+      "example": "We've run out of milk.",
+      "example_translation": "我们的牛奶用完了。",
+      "level": "A2",
+      "related": [
+        "run into",
+        "run away"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "exhaust",
+        "deplete"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": "主语是人，不是物"
+    },
+    "log in": {
+      "pos": "phrasal verb",
+      "meaning": "登录",
+      "pattern": "log in (to + n.)",
+      "example": "Log in to your account.",
+      "example_translation": "登录你的账户。",
+      "level": "A2",
+      "related": [
+        "log out",
+        "check in"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "sign in",
+        "authenticate"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "check out": {
+      "pos": "phrasal verb",
+      "meaning": "退房；查看",
+      "pattern": "check out (+ n.)",
+      "example": "Check out this new restaurant!",
+      "example_translation": "看看这家新餐厅！",
+      "level": "A2",
+      "related": [
+        "check in",
+        "log out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "examine",
+        "leave"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "throw away": {
+      "pos": "phrasal verb",
+      "meaning": "扔掉",
+      "pattern": "throw away + n.",
+      "example": "Don't throw away the receipt.",
+      "example_translation": "别扔掉收据。",
+      "level": "A2",
+      "related": [
+        "give away",
+        "put away"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "discard",
+        "dispose of"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "get through": {
+      "pos": "phrasal verb",
+      "meaning": "通过；完成",
+      "pattern": "get through + n.",
+      "example": "I need to get through this book.",
+      "example_translation": "我需要读完这本书。",
+      "level": "B1",
+      "related": [
+        "get up",
+        "get along",
+        "get over",
+        "get back"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "finish",
+        "pass"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "take up": {
+      "pos": "phrasal verb",
+      "meaning": "开始从事；占据",
+      "pattern": "take up + n./v-ing",
+      "example": "He took up swimming last year.",
+      "example_translation": "他去年开始游泳。",
+      "level": "B1",
+      "related": [
+        "take off",
+        "take over",
+        "take on",
+        "take out",
+        "take in"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "begin",
+        "occupy"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "keep on": {
+      "pos": "phrasal verb",
+      "meaning": "继续",
+      "pattern": "keep on (+ v-ing)",
+      "example": "Keep on trying.",
+      "example_translation": "继续努力。",
+      "level": "A2",
+      "related": [
+        "keep up",
+        "carry on",
+        "go on"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "persist",
+        "continue"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "make up": {
+      "pos": "phrasal verb",
+      "meaning": "编造；组成；化妆",
+      "pattern": "make up + n. / make up (for + n.)",
+      "example": "She made up an excuse.",
+      "example_translation": "她编了个借口。",
+      "level": "B1",
+      "related": [
+        "make out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "invent",
+        "compose"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": "三个含义差异大，需根据语境判断"
+    },
+    "give back": {
+      "pos": "phrasal verb",
+      "meaning": "归还",
+      "pattern": "give back + n.",
+      "example": "Please give back my book.",
+      "example_translation": "请把我的书还回来。",
+      "level": "A2",
+      "related": [
+        "give up",
+        "give in",
+        "give away",
+        "give out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "return",
+        "restore"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "hang up": {
+      "pos": "phrasal verb",
+      "meaning": "挂断电话",
+      "pattern": "hang up",
+      "example": "Don't hang up on me!",
+      "example_translation": "别挂我电话！",
+      "level": "A2",
+      "related": [
+        "hang out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "disconnect"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "stand out": {
+      "pos": "phrasal verb",
+      "meaning": "突出；显眼",
+      "pattern": "stand out (from/among + n.)",
+      "example": "Her talent makes her stand out.",
+      "example_translation": "她的才华让她脱颖而出。",
+      "level": "B1",
+      "related": [
+        "stand by",
+        "stand up"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "excel",
+        "protrude"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "keep up": {
+      "pos": "phrasal verb",
+      "meaning": "跟上；保持",
+      "pattern": "keep up (with + n.)",
+      "example": "It's hard to keep up with the changes.",
+      "example_translation": "很难跟上变化。",
+      "level": "B1",
+      "related": [
+        "keep on"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "maintain"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "carry on": {
+      "pos": "phrasal verb",
+      "meaning": "继续",
+      "pattern": "carry on (+ v-ing)",
+      "example": "Carry on with your work.",
+      "example_translation": "继续你的工作。",
+      "level": "A2",
+      "related": [
+        "carry out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "continue",
+        "proceed"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "put out": {
+      "pos": "phrasal verb",
+      "meaning": "扑灭；出版",
+      "pattern": "put out + n.",
+      "example": "Firefighters put out the fire.",
+      "example_translation": "消防员扑灭了大火。",
+      "level": "B1",
+      "related": [
+        "put on",
+        "put off",
+        "put up with",
+        "put away",
+        "put down"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "extinguish",
+        "publish"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "hold on": {
+      "pos": "phrasal verb",
+      "meaning": "等一下；坚持",
+      "pattern": "hold on",
+      "example": "Hold on, I'll be right back.",
+      "example_translation": "等一下，我马上回来。",
+      "level": "A2",
+      "related": [
+        "hold up"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "wait",
+        "grip"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": "口语常用，表示等一下"
+    },
+    "try on": {
+      "pos": "phrasal verb",
+      "meaning": "试穿",
+      "pattern": "try on + n.",
+      "example": "Can I try on this shirt?",
+      "example_translation": "我能试穿这件衬衫吗？",
+      "level": "A1",
+      "related": [
+        "try out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "fit",
+        "test wear"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "look for": {
+      "pos": "phrasal verb",
+      "meaning": "寻找",
+      "pattern": "look for + n.",
+      "example": "I'm looking for my keys.",
+      "example_translation": "我在找我的钥匙。",
+      "level": "A2",
+      "related": [
+        "look up",
+        "look after",
+        "look into",
+        "look forward to",
+        "look out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "search for",
+        "seek"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "high",
+      "notes": ""
+    },
+    "stand up": {
+      "pos": "phrasal verb",
+      "meaning": "站起来",
+      "pattern": "stand up",
+      "example": "Please stand up when the judge enters.",
+      "example_translation": "法官入场时请起立。",
+      "level": "A1",
+      "related": [
+        "stand by",
+        "stand out",
+        "sit down"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "rise"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "turn out": {
+      "pos": "phrasal verb",
+      "meaning": "结果是；出席",
+      "pattern": "turn out (to be) + n./adj.",
+      "example": "It turned out to be a mistake.",
+      "example_translation": "结果发现是个错误。",
+      "level": "B1",
+      "related": [
+        "turn on",
+        "turn off",
+        "turn down",
+        "turn up"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "prove",
+        "attend"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": "后接 to be 或 that 从句"
+    },
+    "look into": {
+      "pos": "phrasal verb",
+      "meaning": "调查",
+      "pattern": "look into + n.",
+      "example": "The police are looking into the case.",
+      "example_translation": "警方正在调查这个案件。",
+      "level": "B1",
+      "related": [
+        "look up",
+        "look for",
+        "look after",
+        "look forward to"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "investigate",
+        "examine"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "turn on": {
+      "pos": "phrasal verb",
+      "meaning": "打开",
+      "pattern": "turn on + n.",
+      "example": "Turn on the light.",
+      "example_translation": "打开灯。",
+      "level": "A1",
+      "related": [
+        "turn off",
+        "turn out",
+        "turn down",
+        "turn up"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "switch on",
+        "activate"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "high",
+      "notes": ""
+    },
+    "show up": {
+      "pos": "phrasal verb",
+      "meaning": "出现",
+      "pattern": "show up",
+      "example": "He didn't show up for the meeting.",
+      "example_translation": "他没有来开会。",
+      "level": "A2",
+      "related": [
+        "turn up"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "appear",
+        "arrive"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "hold up": {
+      "pos": "phrasal verb",
+      "meaning": "耽搁；举起来",
+      "pattern": "hold up + n.",
+      "example": "Traffic held us up for an hour.",
+      "example_translation": "交通耽搁了我们一个小时。",
+      "level": "B1",
+      "related": [
+        "hold on"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "delay",
+        "rob"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "look forward to": {
+      "pos": "phrasal verb",
+      "meaning": "期待",
+      "pattern": "look forward to + n./v-ing",
+      "example": "I look forward to seeing you.",
+      "example_translation": "我期待见到你。",
+      "level": "B1",
+      "related": [
+        "look up",
+        "look for",
+        "look after",
+        "look into"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "anticipate",
+        "await"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": "to 是介词，后接 n./v-ing"
+    },
+    "move on": {
+      "pos": "phrasal verb",
+      "meaning": "继续前进",
+      "pattern": "move on",
+      "example": "It's time to move on.",
+      "example_translation": "是时候继续前进了。",
+      "level": "B1",
+      "related": [
+        "go on",
+        "carry on"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "progress",
+        "advance"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "give up": {
+      "pos": "phrasal verb",
+      "meaning": "放弃",
+      "pattern": "give up + n./v-ing",
+      "example": "Don't give up hope.",
+      "example_translation": "不要放弃希望。",
+      "level": "A2",
+      "related": [
+        "give in",
+        "give back",
+        "give away",
+        "give out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "quit",
+        "abandon"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": "后接 n./v-ing，不用 to do"
+    },
+    "cut down": {
+      "pos": "phrasal verb",
+      "meaning": "削减",
+      "pattern": "cut down (on + n.)",
+      "example": "You should cut down on sugar.",
+      "example_translation": "你应该减少吃糖。",
+      "level": "B1",
+      "related": [
+        "cut off"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "reduce",
+        "decrease"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "get up": {
+      "pos": "phrasal verb",
+      "meaning": "起床",
+      "pattern": "get up",
+      "example": "I get up at 7 every morning.",
+      "example_translation": "我每天早上7点起床。",
+      "level": "A1",
+      "related": [
+        "get over",
+        "get through",
+        "get along",
+        "get back"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "rise",
+        "wake"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "high",
+      "notes": ""
+    },
+    "hang out": {
+      "pos": "phrasal verb",
+      "meaning": "闲逛",
+      "pattern": "hang out (with + n.)",
+      "example": "We hang out at the mall on weekends.",
+      "example_translation": "我们周末在商场闲逛。",
+      "level": "A2",
+      "related": [
+        "hang up"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "spend time",
+        "socialize"
+      ],
+      "antonyms": [],
+      "register": "informal",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "look up": {
+      "pos": "phrasal verb",
+      "meaning": "查阅；向上看",
+      "pattern": "look up + n. / look n. up",
+      "example": "Can you look up this word in the dictionary?",
+      "example_translation": "你能在词典里查这个词吗？",
+      "level": "B1",
+      "related": [
+        "look for",
+        "look after",
+        "look into",
+        "look forward to",
+        "look out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "search for",
+        "consult"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "high",
+      "notes": "强调主动查阅；注意与 look up to（尊敬）区分"
+    },
+    "let go": {
+      "pos": "phrasal verb",
+      "meaning": "放手",
+      "pattern": "let go (of + n.)",
+      "example": "Let go of the rope.",
+      "example_translation": "松开绳子。",
+      "level": "B1",
+      "related": [
+        "let down"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "release"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "find out": {
+      "pos": "phrasal verb",
+      "meaning": "发现；查明",
+      "pattern": "find out + n./wh-clause",
+      "example": "I need to find out the truth.",
+      "example_translation": "我需要查明真相。",
+      "level": "A2",
+      "related": [
+        "figure out",
+        "point out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "discover",
+        "learn"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "high",
+      "notes": ""
+    },
+    "set up": {
+      "pos": "phrasal verb",
+      "meaning": "建立；设置",
+      "pattern": "set up + n.",
+      "example": "They set up a new company.",
+      "example_translation": "他们成立了新公司。",
+      "level": "A2",
+      "related": [
+        "set off",
+        "set out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "establish",
+        "install"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "put up with": {
+      "pos": "phrasal verb",
+      "meaning": "忍受",
+      "pattern": "put up with + n.",
+      "example": "I can't put up with the noise.",
+      "example_translation": "我受不了这种噪音。",
+      "level": "B1",
+      "related": [
+        "put on",
+        "put off",
+        "put out",
+        "put away",
+        "put down"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "tolerate",
+        "endure"
+      ],
+      "antonyms": [],
+      "register": "informal",
+      "frequency": "medium",
+      "notes": "常用于否定句，表示无法忍受"
+    },
+    "set off": {
+      "pos": "phrasal verb",
+      "meaning": "出发；引发",
+      "pattern": "set off / set off + n.",
+      "example": "We set off early in the morning.",
+      "example_translation": "我们一大早就出发了。",
+      "level": "A2",
+      "related": [
+        "set up",
+        "set out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "depart",
+        "trigger"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "call off": {
+      "pos": "phrasal verb",
+      "meaning": "取消",
+      "pattern": "call off + n.",
+      "example": "They called off the meeting.",
+      "example_translation": "他们取消了会议。",
+      "level": "B1",
+      "related": [
+        "put off"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "cancel",
+        "abort"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "make out": {
+      "pos": "phrasal verb",
+      "meaning": "辨认出；理解",
+      "pattern": "make out + n.",
+      "example": "I can't make out the handwriting.",
+      "example_translation": "我看不清字迹。",
+      "level": "B1",
+      "related": [
+        "make up"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "discern",
+        "understand"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "log out": {
+      "pos": "phrasal verb",
+      "meaning": "登出",
+      "pattern": "log out (of + n.)",
+      "example": "Don't forget to log out.",
+      "example_translation": "别忘了登出。",
+      "level": "A2",
+      "related": [
+        "log in",
+        "check out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "sign out"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "low",
+      "notes": ""
+    },
+    "catch up": {
+      "pos": "phrasal verb",
+      "meaning": "赶上",
+      "pattern": "catch up (with + n.)",
+      "example": "Run faster or you won't catch up.",
+      "example_translation": "跑快点，不然你就赶不上了。",
+      "level": "A2",
+      "related": [
+        "keep up"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "reach",
+        "update"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "end up": {
+      "pos": "phrasal verb",
+      "meaning": "最终成为",
+      "pattern": "end up (+ v-ing / + n.)",
+      "example": "He ended up becoming a doctor.",
+      "example_translation": "他最终成为了一名医生。",
+      "level": "B1",
+      "related": [
+        "wind up"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "finish",
+        "conclude"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": "后接 v-ing 形式"
+    },
+    "come across": {
+      "pos": "phrasal verb",
+      "meaning": "偶然遇到",
+      "pattern": "come across + n.",
+      "example": "I came across an old friend.",
+      "example_translation": "我偶然遇到了一位老朋友。",
+      "level": "B1",
+      "related": [
+        "come up with",
+        "come along",
+        "come back",
+        "come down",
+        "come in"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "encounter",
+        "find"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "pass away": {
+      "pos": "phrasal verb",
+      "meaning": "去世",
+      "pattern": "pass away",
+      "example": "His grandfather passed away last year.",
+      "example_translation": "他祖父去年去世了。",
+      "level": "B1",
+      "related": [
+        "pass out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "die",
+        "depart"
+      ],
+      "antonyms": [],
+      "register": "formal",
+      "frequency": "medium",
+      "notes": "die 的委婉说法"
+    },
+    "take on": {
+      "pos": "phrasal verb",
+      "meaning": "承担；雇佣",
+      "pattern": "take on + n.",
+      "example": "She took on too much work.",
+      "example_translation": "她承担了太多工作。",
+      "level": "B1",
+      "related": [
+        "take off",
+        "take over",
+        "take up",
+        "take out",
+        "take in"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "hire",
+        "undertake"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "work out": {
+      "pos": "phrasal verb",
+      "meaning": "锻炼；解决",
+      "pattern": "work out / work out + n.",
+      "example": "I work out three times a week.",
+      "example_translation": "我每周锻炼三次。",
+      "level": "A2",
+      "related": [
+        "figure out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "exercise",
+        "solve"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "high",
+      "notes": ""
+    },
+    "pull through": {
+      "pos": "phrasal verb",
+      "meaning": "渡过难关",
+      "pattern": "pull through",
+      "example": "She pulled through the illness.",
+      "example_translation": "她渡过了疾病的难关。",
+      "level": "B1",
+      "related": [
+        "pull over",
+        "get through"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "survive",
+        "recover"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "put off": {
+      "pos": "phrasal verb",
+      "meaning": "推迟",
+      "pattern": "put off + n./v-ing",
+      "example": "Don't put off until tomorrow.",
+      "example_translation": "不要拖到明天。",
+      "level": "A2",
+      "related": [
+        "put on",
+        "put out",
+        "put away",
+        "put down",
+        "put up with"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "postpone",
+        "delay"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": "后接 n./v-ing，不用 to do"
+    },
+    "cut off": {
+      "pos": "phrasal verb",
+      "meaning": "切断",
+      "pattern": "cut off + n.",
+      "example": "They cut off the electricity.",
+      "example_translation": "他们切断了电源。",
+      "level": "B1",
+      "related": [
+        "cut down"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "disconnect",
+        "sever"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "fill in": {
+      "pos": "phrasal verb",
+      "meaning": "填写",
+      "pattern": "fill in + n.",
+      "example": "Please fill in this form.",
+      "example_translation": "请填写这张表格。",
+      "level": "A2",
+      "related": [
+        "fill out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "complete"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "wake up": {
+      "pos": "phrasal verb",
+      "meaning": "醒来",
+      "pattern": "wake up",
+      "example": "I wake up at 6 every day.",
+      "example_translation": "我每天6点醒来。",
+      "level": "A1",
+      "related": [
+        "grow up"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "awaken"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "high",
+      "notes": ""
+    },
+    "try out": {
+      "pos": "phrasal verb",
+      "meaning": "试用；试验",
+      "pattern": "try out + n.",
+      "example": "Let's try out the new software.",
+      "example_translation": "我们来试用新软件。",
+      "level": "A2",
+      "related": [
+        "try on"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "test",
+        "experiment"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "drop out": {
+      "pos": "phrasal verb",
+      "meaning": "退出；辍学",
+      "pattern": "drop out (of + n.)",
+      "example": "He dropped out of college.",
+      "example_translation": "他从大学辍学了。",
+      "level": "B1",
+      "related": [
+        "drop by"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "quit",
+        "withdraw"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": "常与 of 连用"
+    },
+    "check in": {
+      "pos": "phrasal verb",
+      "meaning": "登记入住",
+      "pattern": "check in (at + n.)",
+      "example": "We need to check in at the hotel.",
+      "example_translation": "我们需要在酒店登记入住。",
+      "level": "A2",
+      "related": [
+        "check out",
+        "log in"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "register"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "grow up": {
+      "pos": "phrasal verb",
+      "meaning": "长大",
+      "pattern": "grow up",
+      "example": "She grew up in a small town.",
+      "example_translation": "她在一个小镇长大。",
+      "level": "A2",
+      "related": [
+        "wake up",
+        "bring up"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "mature"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "take off": {
+      "pos": "phrasal verb",
+      "meaning": "起飞；脱下",
+      "pattern": "take off / take off + n.",
+      "example": "The plane takes off at 8.",
+      "example_translation": "飞机8点起飞。",
+      "level": "A2",
+      "related": [
+        "take over",
+        "take up",
+        "take on",
+        "take out",
+        "take in"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "depart",
+        "remove"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "high",
+      "notes": "及物（脱下）和不及物（起飞）两种用法"
+    },
+    "stand by": {
+      "pos": "phrasal verb",
+      "meaning": "支持；待命",
+      "pattern": "stand by (+ n.)",
+      "example": "I'll stand by you no matter what.",
+      "example_translation": "无论发生什么我都会支持你。",
+      "level": "B1",
+      "related": [
+        "stand up",
+        "stand out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "support",
+        "wait"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "get over": {
+      "pos": "phrasal verb",
+      "meaning": "克服；恢复",
+      "pattern": "get over + n.",
+      "example": "She got over her illness quickly.",
+      "example_translation": "她很快从疾病中恢复过来了。",
+      "level": "B1",
+      "related": [
+        "get up",
+        "get along",
+        "get through",
+        "get back"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "overcome",
+        "recover from"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": "常与 illness/difficulty/shock 搭配"
+    },
+    "get along": {
+      "pos": "phrasal verb",
+      "meaning": "相处；进展",
+      "pattern": "get along (with + n.)",
+      "example": "Do you get along with your neighbors?",
+      "example_translation": "你和邻居相处得好吗？",
+      "level": "A2",
+      "related": [
+        "get up",
+        "get over",
+        "get through",
+        "get back"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "get on",
+        "cooperate"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "break down": {
+      "pos": "phrasal verb",
+      "meaning": "分解；出故障",
+      "pattern": "break down / break down + n.",
+      "example": "The car broke down on the highway.",
+      "example_translation": "车在高速公路上坏了。",
+      "level": "A2",
+      "related": [
+        "break up",
+        "break out",
+        "break in"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "malfunction",
+        "decompose"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": "及物（分解）和不及物（出故障）两种用法"
+    },
+    "pick up": {
+      "pos": "phrasal verb",
+      "meaning": "捡起；学会",
+      "pattern": "pick up + n.",
+      "example": "She picked up Spanish quickly.",
+      "example_translation": "她很快就学会了西班牙语。",
+      "level": "A2",
+      "related": [
+        "pick out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "collect",
+        "learn"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "high",
+      "notes": ""
+    },
+    "go on": {
+      "pos": "phrasal verb",
+      "meaning": "继续；发生",
+      "pattern": "go on (+ v-ing)",
+      "example": "Please go on with your story.",
+      "example_translation": "请继续你的故事。",
+      "level": "A2",
+      "related": [
+        "go through",
+        "go over",
+        "go out",
+        "go off"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "continue",
+        "happen"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "high",
+      "notes": ""
+    },
+    "look after": {
+      "pos": "phrasal verb",
+      "meaning": "照顾",
+      "pattern": "look after + n.",
+      "example": "She looks after the children.",
+      "example_translation": "她照顾孩子们。",
+      "level": "A2",
+      "related": [
+        "look up",
+        "look for",
+        "look into",
+        "look forward to",
+        "look out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "take care of",
+        "care for"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "figure out": {
+      "pos": "phrasal verb",
+      "meaning": "弄明白",
+      "pattern": "figure out + n./wh-clause",
+      "example": "I can't figure out this problem.",
+      "example_translation": "我搞不懂这个问题。",
+      "level": "B1",
+      "related": [
+        "work out",
+        "find out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "understand",
+        "solve"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "drop by": {
+      "pos": "phrasal verb",
+      "meaning": "顺便拜访",
+      "pattern": "drop by (+ n.)",
+      "example": "Drop by anytime you're in the area.",
+      "example_translation": "你随时可以顺便来访。",
+      "level": "A2",
+      "related": [
+        "drop out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "visit",
+        "stop by"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "put away": {
+      "pos": "phrasal verb",
+      "meaning": "收好",
+      "pattern": "put away + n.",
+      "example": "Put away your toys.",
+      "example_translation": "把你的玩具收好。",
+      "level": "A2",
+      "related": [
+        "put on",
+        "put off",
+        "throw away"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "store",
+        "tidy"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "sit down": {
+      "pos": "phrasal verb",
+      "meaning": "坐下",
+      "pattern": "sit down",
+      "example": "Please sit down and make yourself comfortable.",
+      "example_translation": "请坐，别客气。",
+      "level": "A1",
+      "related": [
+        "sit on"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "be seated"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "write down": {
+      "pos": "phrasal verb",
+      "meaning": "写下",
+      "pattern": "write down + n.",
+      "example": "Write down your name and address.",
+      "example_translation": "写下你的名字和地址。",
+      "level": "A1",
+      "related": [
+        "take down"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "note",
+        "record"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "turn down": {
+      "pos": "phrasal verb",
+      "meaning": "拒绝；调低",
+      "pattern": "turn down + n.",
+      "example": "They turned down my offer.",
+      "example_translation": "他们拒绝了我的提议。",
+      "level": "B1",
+      "related": [
+        "turn on",
+        "turn off",
+        "turn out",
+        "turn up"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "reject",
+        "lower"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "point out": {
+      "pos": "phrasal verb",
+      "meaning": "指出",
+      "pattern": "point out + n.",
+      "example": "He pointed out the mistake.",
+      "example_translation": "他指出了错误。",
+      "level": "B1",
+      "related": [
+        "find out",
+        "figure out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "indicate",
+        "highlight"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "put on": {
+      "pos": "phrasal verb",
+      "meaning": "穿上；上演",
+      "pattern": "put on + n.",
+      "example": "Put on your coat.",
+      "example_translation": "穿上你的外套。",
+      "level": "A1",
+      "related": [
+        "put off",
+        "put out",
+        "put away",
+        "put down",
+        "put up with"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "wear",
+        "perform"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "high",
+      "notes": ""
+    },
+    "go through": {
+      "pos": "phrasal verb",
+      "meaning": "经历；仔细检查",
+      "pattern": "go through + n.",
+      "example": "She went through a difficult time.",
+      "example_translation": "她经历了一段困难时期。",
+      "level": "B1",
+      "related": [
+        "go on",
+        "go over",
+        "go out",
+        "go off"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "experience",
+        "examine"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "run into": {
+      "pos": "phrasal verb",
+      "meaning": "偶然遇到",
+      "pattern": "run into + n.",
+      "example": "I ran into an old friend yesterday.",
+      "example_translation": "我昨天偶然遇到了一位老朋友。",
+      "level": "B1",
+      "related": [
+        "run out of",
+        "run away"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "encounter",
+        "meet"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "turn off": {
+      "pos": "phrasal verb",
+      "meaning": "关闭",
+      "pattern": "turn off + n.",
+      "example": "Turn off the TV.",
+      "example_translation": "关掉电视。",
+      "level": "A1",
+      "related": [
+        "turn on",
+        "turn out",
+        "turn down",
+        "turn up"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "switch off",
+        "deactivate"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "high",
+      "notes": ""
+    },
+    "give in": {
+      "pos": "phrasal verb",
+      "meaning": "屈服；提交",
+      "pattern": "give in (to + n.)",
+      "example": "He finally gave in to their demands.",
+      "example_translation": "他最终屈服于他们的要求。",
+      "level": "B1",
+      "related": [
+        "give up",
+        "give back",
+        "give away",
+        "give out"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "yield",
+        "surrender"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    },
+    "think over": {
+      "pos": "phrasal verb",
+      "meaning": "仔细考虑",
+      "pattern": "think over + n.",
+      "example": "Let me think it over.",
+      "example_translation": "让我仔细考虑一下。",
+      "level": "B1",
+      "related": [
+        "think about"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "consider",
+        "ponder"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "low",
+      "notes": ""
+    },
+    "break up": {
+      "pos": "phrasal verb",
+      "meaning": "分手；打碎",
+      "pattern": "break up (with + n.)",
+      "example": "They broke up last month.",
+      "example_translation": "他们上个月分手了。",
+      "level": "B1",
+      "related": [
+        "break down",
+        "break out",
+        "break in"
+      ],
+      "category": "phrasal_verb",
+      "synonyms": [
+        "split up",
+        "separate"
+      ],
+      "antonyms": [],
+      "register": "neutral",
+      "frequency": "medium",
+      "notes": ""
+    }
+  }
+}

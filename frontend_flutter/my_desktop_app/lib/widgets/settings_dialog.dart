@@ -1,4 +1,3 @@
-import 'dart:ui';
 import 'package:fluent_ui/fluent_ui.dart';
 import 'package:provider/provider.dart';
 import '../providers/app_provider.dart';
@@ -25,9 +24,7 @@ class SettingsDialog {
       builder: (ctx) {
         return StatefulBuilder(
           builder: (ctx, setDialogState) {
-            return BackdropFilter(
-              filter: ImageFilter.blur(sigmaX: 20, sigmaY: 20),
-              child: ContentDialog(
+            return ContentDialog(
                 title: const Text('设置'),
                 constraints: const BoxConstraints(maxWidth: 520),
                 content: SizedBox(
@@ -37,62 +34,6 @@ class SettingsDialog {
                       mainAxisSize: MainAxisSize.min,
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        // 毛玻璃效果调节（实时预览）
-                        Consumer<AppProvider>(
-                          builder: (context, p, _) {
-                            return Column(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Row(
-                                  children: [
-                                    Text('毛玻璃效果', style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold, color: FluentTheme.of(context).accentColor)),
-                                    const Spacer(),
-                                    ToggleSwitch(
-                                      checked: p.frostEnabled,
-                                      onChanged: p.setFrostEnabled,
-                                    ),
-                                  ],
-                                ),
-                                if (p.frostEnabled) ...[
-                                  const SizedBox(height: 8),
-                                  Row(
-                                    children: [
-                                      const Text('模糊强度'),
-                                      Expanded(
-                                        child: Slider(
-                                          value: p.blurSigma,
-                                          min: 0,
-                                          max: 30,
-                                          divisions: 30,
-                                          label: p.blurSigma.round().toString(),
-                                          onChanged: p.setBlurSigma,
-                                        ),
-                                      ),
-                                      SizedBox(width: 50, child: Text(p.blurSigma.round().toString(), textAlign: TextAlign.end)),
-                                    ],
-                                  ),
-                                  Row(
-                                    children: [
-                                      const Text('着色浓度'),
-                                      Expanded(
-                                        child: Slider(
-                                          value: p.frostOpacity,
-                                          min: 0.0,
-                                          max: 1.0,
-                                          divisions: 20,
-                                          label: p.frostOpacity.toStringAsFixed(2),
-                                          onChanged: p.setFrostOpacity,
-                                        ),
-                                      ),
-                                      SizedBox(width: 50, child: Text(p.frostOpacity.toStringAsFixed(2), textAlign: TextAlign.end)),
-                                    ],
-                                  ),
-                                ],
-                              ],
-                            );
-                          },
-                        ),
-                        const Divider(),
                         const Text('翻译引擎', style: TextStyle(fontWeight: FontWeight.bold)),
                         const SizedBox(height: 8),
                         ComboBox<String>(

@@ -2,7 +2,7 @@
 name: memoling
 description: "记译 (MemoLing) - AI驱动的语言学习工具"
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.2.0-beta+1
 
 environment:
   sdk: ^3.12.1

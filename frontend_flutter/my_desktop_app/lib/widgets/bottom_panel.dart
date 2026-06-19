@@ -18,8 +18,6 @@ class BottomPanel extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = FluentTheme.of(context);
     return FrostedPanel(
-      blurSigma: provider.blurSigma,
-      opacity: provider.frostOpacity,
       margin: const EdgeInsets.all(8),
       padding: const EdgeInsets.all(16),
       child: SingleChildScrollView(

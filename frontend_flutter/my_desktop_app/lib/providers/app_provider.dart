@@ -2,11 +2,12 @@ import 'dart:ui';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart' show ThemeMode;
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:flutter_acrylic/flutter_acrylic.dart' as acrylic;
 import '../services/api_service.dart';
 import '../services/remediate_queue.dart';
+import '../services/storage_service.dart';
 import '../models/gloss.dart';
 import '../models/syntax.dart';
+import '../models/user_progress.dart';
 
 enum DifficultyMode { easy, normal, hard, custom }
 
@@ -27,11 +28,12 @@ class AppProvider extends ChangeNotifier {
   bool _isLoading = false;
   String _lastMode = 'ai';
   ThemeMode _themeMode = ThemeMode.system;
-  double _blurSigma = 15.0;
-  double _frostOpacity = 0.7;
-  bool _frostEnabled = true;
   bool _backendAvailable = true;
   String _errorMessage = '';
+  bool _debugMode = false;
+
+  // Navigation
+  int _currentPageIndex = 0;
 
   // Gloss: separate notifier to avoid full rebuild
   final Map<String, Gloss> _glossCache = {};
@@ -39,8 +41,17 @@ class AppProvider extends ChangeNotifier {
   Gloss? _hoveredGloss;
   Offset? _tooltipPosition;
 
+  // Global gloss fetch concurrency limiter
+  int _glossFetching = 0;
+  static const int _maxGlossConcurrent = 3;
+  final Set<String> _glossInFlight = {};
+
   // 后台补救队列（懒加载）
   RemediateQueue? _remediateQueue;
+
+  // User progress persistence
+  final StorageService _storage = StorageService();
+  final Map<String, UserProgress> _userProgress = {};
 
   // API config
   String _deepseekApiKey = '';
@@ -69,12 +80,10 @@ class AppProvider extends ChangeNotifier {
   bool get hasScore => _score >= 0;
   String get lastMode => _lastMode;
   ThemeMode get themeMode => _themeMode;
-  double get blurSigma => _blurSigma;
-  double get frostOpacity => _frostOpacity;
-  bool get frostEnabled => _frostEnabled;
   bool get backendAvailable => _backendAvailable;
   String get errorMessage => _errorMessage;
   bool get hasError => _errorMessage.isNotEmpty;
+  bool get debugMode => _debugMode;
 
   Gloss? get hoveredGloss => _hoveredGloss;
   Offset? get tooltipPosition => _tooltipPosition;
@@ -88,6 +97,19 @@ class AppProvider extends ChangeNotifier {
   String get customApiKey => _customApiKey;
   String get customBaseUrl => _customBaseUrl;
   String get customModel => _customModel;
+
+  // Navigation getters/setters
+  int get currentPageIndex => _currentPageIndex;
+  void setCurrentPageIndex(int i) { _currentPageIndex = i; notifyListeners(); }
+
+  // Gloss cache getters
+  int get glossCacheCount => _glossCache.length;
+  List<Gloss> get glossCacheEntries => _glossCache.values.toList();
+
+  /// Lookup the current cached gloss for a word (null if not cached).
+  /// Used by widget-level listeners (e.g. WordTooltipWrapper) to pick up
+  /// contextual AI upgrades triggered by [fetchGlossStatic] in the background.
+  Gloss? getCachedGloss(String word) => _glossCache[word];
 
   bool get shouldShowWordHint {
     if (_mode == DifficultyMode.hard) return false;
@@ -139,11 +161,11 @@ class AppProvider extends ChangeNotifier {
     _customModel = prefs.getString('customModel') ?? '';
     _translationProvider = prefs.getString('translationProvider') ?? 'deepseek';
     _themeMode = ThemeMode.values[prefs.getInt('theme_mode') ?? 2]; // default system (index 2)
-    _blurSigma = prefs.getDouble('blurSigma') ?? 15.0;
-    _frostOpacity = prefs.getDouble('frostOpacity') ?? 0.7;
-    _frostEnabled = prefs.getBool('frostEnabled') ?? true;
+    // Load user progress
+    _loadUserProgress();
     notifyListeners();
-    _updateWindowEffect();
+    // Fetch debug status from backend
+    fetchDebugStatus();
   }
 
   Future<void> _savePreferences() async {
@@ -163,9 +185,6 @@ class AppProvider extends ChangeNotifier {
     await prefs.setString('customModel', _customModel);
     await prefs.setString('translationProvider', _translationProvider);
     await prefs.setInt('theme_mode', _themeMode.index);
-    await prefs.setDouble('blurSigma', _blurSigma);
-    await prefs.setDouble('frostOpacity', _frostOpacity);
-    await prefs.setBool('frostEnabled', _frostEnabled);
   }
 
   void setSourceText(String text) {
@@ -208,43 +227,26 @@ class AppProvider extends ChangeNotifier {
   void toggleScoreDetails(bool value) { _showScoreDetails = value; _savePreferences(); notifyListeners(); }
 
   void toggleTheme(ThemeMode mode) { _themeMode = mode; _savePreferences(); notifyListeners(); }
-  void setBlurSigma(double value) { _blurSigma = value; _savePreferences(); notifyListeners(); }
-  void setFrostOpacity(double value) { _frostOpacity = value; _savePreferences(); _updateWindowEffect(); notifyListeners(); }
-  void setFrostEnabled(bool value) { _frostEnabled = value; _savePreferences(); _updateWindowEffect(); notifyListeners(); }
-  void toggleThemeMode() { _themeMode = _themeMode == ThemeMode.light ? ThemeMode.dark : ThemeMode.light; _savePreferences(); _updateWindowEffect(); notifyListeners(); }
+  void toggleThemeMode() { _themeMode = _themeMode == ThemeMode.light ? ThemeMode.dark : ThemeMode.light; _savePreferences(); notifyListeners(); }
 
   void setBackendAvailable(bool v) { _backendAvailable = v; notifyListeners(); }
 
   void clearError() { _errorMessage = ''; notifyListeners(); }
 
-  Future<void> _updateWindowEffect() async {
+  Future<void> toggleDebugMode(bool enabled) async {
+    _debugMode = enabled;
+    notifyListeners();
     try {
-      final isDark = _themeMode == ThemeMode.dark;
-      if (!_frostEnabled) {
-        // Solid opaque background when frost is disabled
-        final color = isDark
-            ? const Color(0xFF1C1B1F)
-            : const Color(0xFFFDFBFF);
-        await acrylic.Window.setEffect(
-          effect: acrylic.WindowEffect.solid,
-          color: color,
-        );
-        return;
-      }
-      // Light mode: higher alpha for bright white; Dark mode: moderate alpha for deep black
-      final alpha = isDark
-          ? (_frostOpacity * 220).round().clamp(0, 255)
-          : (_frostOpacity * 240).round().clamp(0, 255);
-      final color = isDark
-          ? Color.fromARGB(alpha, 10, 10, 15)
-          : Color.fromARGB(alpha, 250, 250, 255);
-      await acrylic.Window.setEffect(
-        effect: acrylic.WindowEffect.acrylic,
-        color: color,
-      );
-    } catch (_) {
-      // Acrylic not supported on this OS version, ignore
-    }
+      await _apiService.setDebugMode(enabled);
+    } catch (_) {}
+  }
+
+  Future<void> fetchDebugStatus() async {
+    try {
+      final result = await _apiService.getDebugStatus();
+      _debugMode = result;
+      notifyListeners();
+    } catch (_) {}
   }
 
   Map<String, String> _getProviderConfig() {
@@ -346,6 +348,15 @@ class AppProvider extends ChangeNotifier {
   }
 
   // Static fetch - returns Gloss without triggering notifyListeners (for tooltip widgets)
+  // Includes concurrency limiting to prevent flooding the API on rapid mouse movement.
+  // Strategy:
+  //   1) Fast path: getGloss() returns dict hit (no AI) or unknown (AI fallback)
+  //   2) If a sentence is available, immediately fire a background
+  //      getGlossRemediateForced() to get the *contextually correct* meaning
+  //      (this ignores the generic dict sense, so polysemous words get the
+  //      right meaning for the current sentence).
+  //   3) When the contextual answer arrives, overwrite the cache entry and
+  //      notify listeners so any open tooltip can re-render.
   Future<Gloss> fetchGlossStatic(String word) async {
     if (word.isEmpty) {
       return Gloss(word: word, partOfSpeech: 'unknown', meaning: '未知', phraseUsage: '', example: '');
@@ -353,19 +364,87 @@ class AppProvider extends ChangeNotifier {
     if (_glossCache.containsKey(word)) {
       return _glossCache[word]!;
     }
-    final config = _getProviderConfig();
-    final gloss = await _apiService.getGloss(
-      word, 'en',
-      providerBaseUrl: config['base_url'] ?? '',
-      apiKey: config['api_key'] ?? '',
-      model: config['model'] ?? '',
-    );
-    _glossCache[word] = gloss;
-    // 触发补救：把同句未缓存词一起预热（unknown 时尤其有价值）
-    if (gloss.isUnknown && _sourceText.isNotEmpty) {
-      _remediateQueue?.enqueueSentence(_sourceText);
+    // Skip if already being fetched by another tooltip
+    if (_glossInFlight.contains(word)) {
+      // Wait for the in-flight request to complete
+      for (int i = 0; i < 50; i++) {
+        await Future.delayed(const Duration(milliseconds: 100));
+        if (_glossCache.containsKey(word)) return _glossCache[word]!;
+        if (!_glossInFlight.contains(word)) break;
+      }
+      // Fallback: return unknown if still not available
+      return _glossCache[word] ?? Gloss(word: word, partOfSpeech: 'unknown', meaning: '未知', phraseUsage: '', example: '');
     }
-    return gloss;
+    // Throttle: wait if too many concurrent requests
+    while (_glossFetching >= _maxGlossConcurrent) {
+      await Future.delayed(const Duration(milliseconds: 50));
+    }
+    _glossFetching++;
+    _glossInFlight.add(word);
+    try {
+      final config = _getProviderConfig();
+      final gloss = await _apiService.getGloss(
+        word, 'en',
+        providerBaseUrl: config['base_url'] ?? '',
+        apiKey: config['api_key'] ?? '',
+        model: config['model'] ?? '',
+      );
+      _glossCache[word] = gloss;
+      // 触发补救：把同句未缓存词一起预热（unknown 时尤其有价值）
+      if (gloss.isUnknown && _sourceText.isNotEmpty) {
+        _remediateQueue?.enqueueSentence(_sourceText);
+      }
+      // NEW: always schedule a contextual lookup in background when we have
+      // a sentence, so dict-matched polysemous words get upgraded to the
+      // sentence-correct meaning without blocking the hover.
+      if (_sourceText.isNotEmpty && _sourceText.trim() != word) {
+        _scheduleContextualLookup(word);
+      }
+      return gloss;
+    } finally {
+      _glossFetching--;
+      _glossInFlight.remove(word);
+    }
+  }
+
+  /// Fire-and-forget contextual lookup. Throttled to one in-flight per
+  /// source text to avoid hammering the API.
+  String? _contextualInFlightSentence;
+  void _scheduleContextualLookup(String word) {
+    final sentence = _sourceText;
+    if (sentence.isEmpty) return;
+    // Only one contextual fetch at a time per source text
+    if (_contextualInFlightSentence == sentence) return;
+    _contextualInFlightSentence = sentence;
+    () async {
+      try {
+        // Wait briefly so we don't fire on every single hover
+        await Future.delayed(const Duration(milliseconds: 250));
+        final config = _getProviderConfig();
+        // Skip if API key is empty - no point forcing AI
+        if ((config['api_key'] ?? '').isEmpty) return;
+        final contextual = await _apiService.getGlossRemediateForced(
+          word: word,
+          sentence: sentence,
+          providerBaseUrl: config['base_url'] ?? '',
+          apiKey: config['api_key'] ?? '',
+          model: config['model'] ?? '',
+        );
+        // Only overwrite if we got a real result (not the failure placeholder)
+        if (!contextual.isUnknown && contextual.meaning != '上下文查询失败') {
+          final prev = _glossCache[word];
+          _glossCache[word] = contextual;
+          // Notify only when the entry actually changed (so tooltips refresh)
+          if (prev == null || prev.meaning != contextual.meaning) {
+            notifyListeners();
+          }
+        }
+      } catch (_) {
+        // Swallow - the dict result is still on screen
+      } finally {
+        _contextualInFlightSentence = null;
+      }
+    }();
   }
 
   void updateTooltipPosition(Offset position) {
@@ -387,6 +466,64 @@ class AppProvider extends ChangeNotifier {
   }
 
   Future<void> parseSyntax() async => _parseSyntax();
+
+  // ── User progress (mastery / favorite / notes) ──
+
+  Future<void> _loadUserProgress() async {
+    final loaded = await _storage.loadUserProgress();
+    _userProgress.addAll(loaded);
+  }
+
+  Map<String, UserProgress> get userProgress => Map.unmodifiable(_userProgress);
+  UserProgress? getProgress(String word) => _userProgress[word];
+
+  MasteryLevel getMastery(String word) =>
+      _userProgress[word]?.mastery ?? MasteryLevel.newWord;
+
+  bool isFavorite(String word) =>
+      _userProgress[word]?.isFavorite ?? false;
+
+  String getUserNote(String word) =>
+      _userProgress[word]?.userNote ?? '';
+
+  Future<void> setMastery(String word, MasteryLevel level) async {
+    await _storage.setMastery(word, level);
+    final existing = _userProgress[word];
+    _userProgress[word] = (existing ?? UserProgress(word: word)).copyWith(
+      mastery: level,
+      lastReviewed: DateTime.now(),
+      reviewCount: (existing?.reviewCount ?? 0) + 1,
+    );
+    notifyListeners();
+  }
+
+  Future<void> toggleFavorite(String word) async {
+    await _storage.toggleFavorite(word);
+    final existing = _userProgress[word];
+    _userProgress[word] = (existing ?? UserProgress(word: word)).copyWith(
+      isFavorite: !(existing?.isFavorite ?? false),
+    );
+    notifyListeners();
+  }
+
+  Future<void> setUserNote(String word, String note) async {
+    await _storage.setUserNote(word, note);
+    final existing = _userProgress[word];
+    _userProgress[word] = (existing ?? UserProgress(word: word)).copyWith(userNote: note);
+    notifyListeners();
+  }
+
+  Future<void> removeProgress(String word) async {
+    await _storage.removeProgress(word);
+    _userProgress.remove(word);
+    notifyListeners();
+  }
+
+  Future<void> clearAllProgress() async {
+    await _storage.clearAll();
+    _userProgress.clear();
+    notifyListeners();
+  }
 
   void reset() {
     _sourceText = '';

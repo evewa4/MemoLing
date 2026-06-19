@@ -152,6 +152,47 @@ class ApiService {
     }
   }
 
+  /// Context-aware gloss that *forces* AI to disambiguate by sentence,
+  /// ignoring the dictionary fast-path and the on-disk cache.
+  /// Used by the easy-mode hover so that the meaning shown matches the
+  /// current sentence, not a generic first-dictionary sense.
+  Future<Gloss> getGlossRemediateForced({
+    required String word,
+    required String sentence,
+    String providerBaseUrl = '',
+    String apiKey = '',
+    String model = '',
+  }) async {
+    try {
+      final response = await http.post(
+        Uri.parse('$serverUrl/gloss/remediate'),
+        headers: {'Content-Type': 'application/json'},
+        body: jsonEncode({
+          'word': word,
+          'sentence': sentence,
+          'lang': 'en',
+          'base_url': providerBaseUrl,
+          'api_key': apiKey,
+          'model': model,
+          'force_ai': true,
+        }),
+      ).timeout(const Duration(seconds: 30));
+
+      if (response.statusCode == 200) {
+        return Gloss.fromJson(jsonDecode(response.body));
+      }
+      throw Exception('Gloss remediate forced failed: ${response.statusCode}');
+    } catch (e) {
+      return Gloss(
+        word: word,
+        partOfSpeech: 'unknown',
+        meaning: '上下文查询失败',
+        phraseUsage: '',
+        example: '',
+      );
+    }
+  }
+
   Future<SyntaxParse> parseSyntax(String sentence) async {
     try {
       final response = await http.post(
@@ -192,5 +233,59 @@ class ApiService {
     } catch (e) {
       return {'success': false, 'message': '无法连接后端服务: $e', 'latency_ms': 0};
     }
+  }
+
+  /// Request graceful shutdown of the backend server
+  Future<void> shutdown() async {
+    try {
+      await http.post(
+        Uri.parse('$serverUrl/shutdown'),
+        headers: {'Content-Type': 'application/json'},
+      ).timeout(const Duration(milliseconds: 500));
+    } catch (_) {
+      // Backend may already be down, ignore
+    }
+  }
+
+  /// Toggle debug mode on the backend (enables detailed logging to log/ directory)
+  Future<void> setDebugMode(bool enabled) async {
+    try {
+      await http.post(
+        Uri.parse('$serverUrl/debug/toggle'),
+        headers: {'Content-Type': 'application/json'},
+        body: jsonEncode({'enabled': enabled}),
+      ).timeout(const Duration(milliseconds: 3000));
+    } catch (_) {}
+  }
+
+  /// Get current debug mode status from the backend
+  Future<bool> getDebugStatus() async {
+    try {
+      final response = await http.post(
+        Uri.parse('$serverUrl/debug/status'),
+        headers: {'Content-Type': 'application/json'},
+      ).timeout(const Duration(milliseconds: 2000));
+      if (response.statusCode == 200) {
+        final data = jsonDecode(response.body);
+        return data['debug_mode'] == true;
+      }
+    } catch (_) {}
+    return false;
+  }
+
+  /// Fetch the last N lines of the backend log file
+  Future<List<String>> getDebugLogs({int tail = 200}) async {
+    try {
+      final response = await http.post(
+        Uri.parse('$serverUrl/debug/logs'),
+        headers: {'Content-Type': 'application/json'},
+        body: jsonEncode({'tail': tail}),
+      ).timeout(const Duration(milliseconds: 3000));
+      if (response.statusCode == 200) {
+        final data = jsonDecode(response.body);
+        return List<String>.from(data['lines'] ?? []);
+      }
+    } catch (_) {}
+    return [];
   }
 }

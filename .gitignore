@@ -9,9 +9,6 @@ target/
 **/build/
 **/doc/api/
 **/ios/Flutter/.last_build_id
-*.lock
-!pubspec.lock
-pubspec.lock
 
 # IDE
 .idea/
@@ -32,10 +29,13 @@ MemoLing-*.zip
 
 # Release notes (maintained on GitHub)
 RELEASE_NOTES.md
+RELEASE_ACKS.md
 
 # Sensitive data - NEVER commit these
 **/.env
-**/.env.*
+**/.env.local
+**/.env.production
+**/.env.development
 **/secrets.*
 **/*api_key*
 **/*credential*
@@ -43,3 +43,8 @@ RELEASE_NOTES.md
 
 # Cache
 **/gloss_cache.json
+
+# Backend log files (runtime artifacts)
+backend_rust/log/
+backend_rust/data/*.log
+
