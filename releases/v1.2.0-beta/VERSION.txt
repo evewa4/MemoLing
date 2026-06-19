@@ -1,0 +1,9 @@
+1.2.0-beta
+frontend=1.2.0-beta+1
+backend=0.2.0-beta.1
+build_date=2026-06-19
+channel=beta
+flutter=3.44.1
+dart=3.12.1
+rust=stable
+platform=windows-x64

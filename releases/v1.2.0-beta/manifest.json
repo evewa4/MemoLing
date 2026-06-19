@@ -1,0 +1,36 @@
+{
+  "name": "v1.2.0-beta",
+  "channel": "beta",
+  "prerelease": true,
+  "published_at": "2026-06-19",
+  "frontend": {
+    "name": "memoling",
+    "version": "1.2.0-beta",
+    "build": "1"
+  },
+  "backend": {
+    "name": "language_learning_backend",
+    "version": "0.2.0-beta.1"
+  },
+  "platform": "windows-x64",
+  "build_toolchain": {
+    "flutter": "3.44.1",
+    "dart": "3.12.1",
+    "rust": "stable"
+  },
+  "artifacts": [
+    {
+      "name": "memoling-v1.2.0-beta-windows-x64.zip",
+      "type": "application/zip",
+      "size_bytes": 16730189,
+      "size_mb": 15.96,
+      "sha256": "D718830D41EE2C76FBA4E4D7F101D55EC98295CB1C1894B1139F2C637247743C",
+      "uploaded": false,
+      "note": "MCP tool set does not include create_release / upload_release_asset. Upload this zip via the GitHub web UI on the release page."
+    }
+  ],
+  "previous_release": "v1.1.0",
+  "risk_level": "medium",
+  "release_branch": "release/v1.2.0-beta",
+  "pr_target": "main"
+}
